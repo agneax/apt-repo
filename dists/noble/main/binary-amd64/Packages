@@ -62,14 +62,14 @@ SHA1: 15b2410c8adbcf648637b3ebd0655c0c34e20e16
 SHA256: eac727c3d42ac7516709eb40db359b50167149be49cbb8d1699df4dffd6e7fee
 
 Package: agneax-kit
-Version: 1.1.1-1
+Version: 1.1.2-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <developer@agneax.com>
-Installed-Size: 4071
+Installed-Size: 4073
 Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf5bluezqt6 (>= 5.77.0), libkf5coreaddons5 (>= 4.97.0), libkf5networkmanagerqt6 (>= 5.99.0), libkf5screen-bin (>= 4:5.17.5~), libkf5screen8 (>= 4:5.26.90), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.7.0) | libqt5quick5-gles (>= 5.7.0), libqt5sensors5 (>= 5.6.0), libqt5widgets5t64 (>= 5.1.0), libstdc++6 (>= 5), iw, hostapd, dnsmasq-base, bluez
 Conflicts: libcutefish
 Replaces: libcutefish
-Provides: agneaxkit, libagneaxkit, libcutefish (= 1.1.1-1)
+Provides: agneaxkit, libagneaxkit, libcutefish (= 1.1.2-1)
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
@@ -77,11 +77,11 @@ Description: AgneaX OS System Library and Hardware Kit (AgneaxKit)
  Hardware abstraction layer, system services bridge, and QML extension
  plugins for AgneaX OS desktop environment (Accounts, Audio, Bluetooth,
  NetworkManagement, Screen, System, and MPRIS).
-Filename: pool/main/agneax-kit_1.1.1-1_amd64.deb
-Size: 520788
-MD5sum: 0754aaacbfebd4360e76eaedbbff7690
-SHA1: 6285d09c2315c20e220d61eb7fb7bdf562878a8f
-SHA256: e81675b620366ab1cdda60ac28d176a55b392a1a40682d64b1bdf333edc4274a
+Filename: pool/main/agneax-kit_1.1.2-1_amd64.deb
+Size: 522756
+MD5sum: 4398cead90d419f39d5ce90af33faa09
+SHA1: 7e25fca3df6763ad88fca4121996653582814f76
+SHA256: 0ac6aee921357ab916d4ac0d694a9724e4ec6b9b633825b0f559c690d835c990
 
 Package: agneax-launcher
 Version: 1.0.4-1
@@ -106,7 +106,7 @@ SHA1: 40b7062319d4d7906a870dadbb9aa3994c747617
 SHA256: 5d5fc2d21442bb6bf1609c24f3adbd2d527ead8f999088119ee5b8679d80146e
 
 Package: agneax-settings
-Version: 0.8.7-1
+Version: 0.8.8-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1774
@@ -119,11 +119,11 @@ Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.8.7-1_amd64.deb
-Size: 506594
-MD5sum: f2d402fae7f77181caf89578ef9cfba4
-SHA1: 777646fd86e4b74aa89b415205945b51603ef365
-SHA256: 8f78187458daa623b006b95f60655bceb809f8c4baceeb51cb2395e7ef39d551
+Filename: pool/main/agneax-settings_0.8.8-1_amd64.deb
+Size: 506794
+MD5sum: 0d670708ed46f4afba13e91a839e5a61
+SHA1: 1e36ac1d68a0a8a86444e5c6acef84816f868be8
+SHA256: 29360f8b551016269ca11c521ea0811f05b8c8e419049ba10ee407873d1a6b03
 
 Package: agneax-statusbar
 Version: 0.9.6-1
