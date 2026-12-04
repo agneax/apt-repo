@@ -126,10 +126,10 @@ SHA1: 777646fd86e4b74aa89b415205945b51603ef365
 SHA256: 8f78187458daa623b006b95f60655bceb809f8c4baceeb51cb2395e7ef39d551
 
 Package: agneax-statusbar
-Version: 0.9.5-1
+Version: 0.9.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 731
+Installed-Size: 735
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
 Conflicts: cutefish-statusbar
 Replaces: cutefish-statusbar
@@ -140,11 +140,11 @@ Homepage: https://github.com/agneax/statusbar
 Description: AgneaX OS Statusbar
  Modern and elegant top status bar for AgneaX Desktop Environment.
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
-Filename: pool/main/agneax-statusbar_0.9.5-1_amd64.deb
-Size: 189988
-MD5sum: 114971d7312e9d02aa6de0f531c0e8ae
-SHA1: 27566f5221d8ee4e7c31a01403052c8909fe965e
-SHA256: f5818203ffaf81209864f5aec9b4891adc0f78a77d5d843561606c84e49dab4c
+Filename: pool/main/agneax-statusbar_0.9.6-1_amd64.deb
+Size: 190240
+MD5sum: bc48e05b5f2f06dc793576de8d4e3379
+SHA1: 57ec7db8089c2154c3f1087d559b29254031b02e
+SHA256: f2aab70379844c7df0dcd2bcacd110966e77496f5f0001a476075cc1dd2635bc
 
 Package: agneax-updator
 Version: 0.9.2-1
