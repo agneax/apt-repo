@@ -1,12 +1,12 @@
 Package: agneax-daemon
-Version: 0.8.4-1
+Version: 0.8.5-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 77
+Installed-Size: 78
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
 Conflicts: cutefish-daemon
 Replaces: cutefish-daemon
-Provides: cutefish-daemon (= 0.8.4-1)
+Provides: cutefish-daemon (= 0.8.5-1)
 Section: admin
 Priority: optional
 Homepage: https://github.com/agneax/daemon
@@ -14,11 +14,11 @@ Description: AgneaX OS System Daemon
  Privileged background D-Bus service for application uninstallation, package
  transactions, and system state management in AgneaX OS.
  Harmonized with AgniUi and Qt desktop components.
-Filename: pool/main/agneax-daemon_0.8.4-1_amd64.deb
-Size: 19480
-MD5sum: e86b3419faf261a67d0da98f6be9a933
-SHA1: 51716b0c90374ea8e1d1c91ea546fa93e4e11e8d
-SHA256: 94917f26e6d43d9207599262668c83bb70653011cb7958421f6ae0dc0749f729
+Filename: pool/main/agneax-daemon_0.8.5-1_amd64.deb
+Size: 19800
+MD5sum: 7ae07e9803f27168c42a18b61fb88bc5
+SHA1: f307b7b9fbd187f0cd88830c854f24ffc73aff45
+SHA256: 151ea514e4b9204db80eaefc21b4a40460e257bf8403bab87cd6e9c9f92db1e1
 
 Package: agneax-filemanager
 Version: 0.8.0-1
