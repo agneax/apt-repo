@@ -62,10 +62,10 @@ SHA1: 15b2410c8adbcf648637b3ebd0655c0c34e20e16
 SHA256: eac727c3d42ac7516709eb40db359b50167149be49cbb8d1699df4dffd6e7fee
 
 Package: agneax-launcher
-Version: 1.0.3-1
+Version: 1.0.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 337
+Installed-Size: 341
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
 Conflicts: cutefish-launcher
 Replaces: cutefish-launcher
@@ -77,11 +77,11 @@ Description: AgneaX OS Full-screen Application Launcher
  Modern, sleek, and high-performance full-screen application launcher for AgneaX OS.
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
-Filename: pool/main/agneax-launcher_1.0.3-1_amd64.deb
-Size: 85744
-MD5sum: e21c7d5e658918a68a10e902b94fe5f0
-SHA1: 5fefa04ba379ab59a4f813819ce66a90ead537e9
-SHA256: a312a61b27fef7f449957d39378a1492894b56cb108ffea58d1f489a18799c71
+Filename: pool/main/agneax-launcher_1.0.4-1_amd64.deb
+Size: 86124
+MD5sum: cceb33fa6b0eb516bca20ea9e524eac7
+SHA1: 40b7062319d4d7906a870dadbb9aa3994c747617
+SHA256: 5d5fc2d21442bb6bf1609c24f3adbd2d527ead8f999088119ee5b8679d80146e
 
 Package: agneax-settings
 Version: 0.8.6-1
