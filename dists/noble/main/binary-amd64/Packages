@@ -63,3 +63,20 @@ MD5sum: e21c7d5e658918a68a10e902b94fe5f0
 SHA1: 5fefa04ba379ab59a4f813819ce66a90ead537e9
 SHA256: a312a61b27fef7f449957d39378a1492894b56cb108ffea58d1f489a18799c71
 
+Package: agneax-videoplayer
+Version: 1.0.2-1
+Architecture: amd64
+Maintainer: Agneax Team <dev@agneax.org>
+Installed-Size: 281
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libmpv2 (>= 0.29), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.4.0) | libqt5quick5-gles (>= 5.4.0), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qtdeclarative-abi-5-15-13
+Section: video
+Priority: optional
+Homepage: https://github.com/agneax/videoplayer
+Description: Video Player
+ An open source modern video player built with Qt/QML and libmpv.
+Filename: pool/main/agneax-videoplayer_1.0.2-1_amd64.deb
+Size: 81966
+MD5sum: 51256c8b70d86e7ed882b76400fdefe5
+SHA1: 15187ca84a8802961628776c0e7e99ef6e401dd2
+SHA256: 2d59f7e61e3be9b240b7913843d878263f0da29deb0380b65574aa5626b82fb2
+
