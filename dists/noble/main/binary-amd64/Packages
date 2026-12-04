@@ -11,9 +11,9 @@ Section: admin
 Priority: optional
 Homepage: https://github.com/agneax/daemon
 Description: AgneaX OS System Daemon
-Privileged background D-Bus service for application uninstallation, package
-transactions, and system state management in AgneaX OS.
-Harmonized with AgniUi and Qt desktop components.
+ Privileged background D-Bus service for application uninstallation, package
+ transactions, and system state management in AgneaX OS.
+ Harmonized with AgniUi and Qt desktop components.
 Filename: pool/main/agneax-daemon_0.8.3-1_amd64.deb
 Size: 19186
 MD5sum: 9684d87d67bbb40f16f94970ed8a5e2f
@@ -33,8 +33,8 @@ Section: utils
 Priority: optional
 Homepage: https://agneax.org
 Description: AgneaxOS File Manager
-Agneax File Manager, simple to use, beautiful, and retain the classic
-PC interactive design.
+ Agneax File Manager, simple to use, beautiful, and retain the classic
+ PC interactive design.
 Filename: pool/main/agneax-filemanager_0.8.0-1_amd64.deb
 Size: 245460
 MD5sum: 513e89185920cd6a0443848e0a8d37ff
