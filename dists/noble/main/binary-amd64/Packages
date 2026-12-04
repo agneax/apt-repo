@@ -1,3 +1,23 @@
+Package: agneax-core
+Version: 1.0.4-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 1605
+Depends: accountsservice, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
+Conflicts: cutefish-core
+Replaces: cutefish-core
+Provides: cutefish-core (= 1.0.4-1)
+Section: devel
+Priority: optional
+Homepage: https://github.com/agneax/core
+Description: AgneaX OS System Components
+ Core desktop session, window management integrations, and system daemons for AgneaX OS.
+Filename: pool/main/agneax-core_1.0.4-1_amd64.deb
+Size: 375220
+MD5sum: 327fdca6b7cec6abc58ccb2c49b96004
+SHA1: 710fce5b7f9ca0addfa42d6214c8d2af9423b950
+SHA256: 1898ab09204fb0247cc5f5547fa0b5496cbf2eaf8ddf21333715eeda3f7b21d3
+
 Package: agneax-daemon
 Version: 0.8.5-1
 Architecture: amd64
@@ -62,6 +82,47 @@ Size: 85744
 MD5sum: e21c7d5e658918a68a10e902b94fe5f0
 SHA1: 5fefa04ba379ab59a4f813819ce66a90ead537e9
 SHA256: a312a61b27fef7f449957d39378a1492894b56cb108ffea58d1f489a18799c71
+
+Package: agneax-settings
+Version: 0.8.6-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.com>
+Installed-Size: 1773
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
+Conflicts: cutefish-settings
+Replaces: cutefish-settings
+Provides: cutefish-settings
+Section: devel
+Priority: optional
+Homepage: https://agneax.com
+Description: AgneaxOS System Settings
+ Modern, beautiful system settings application for AgneaxOS desktop.
+Filename: pool/main/agneax-settings_0.8.6-1_amd64.deb
+Size: 506232
+MD5sum: d9dd7482c1424a68e3fc44977374073e
+SHA1: 09cd5c2c4c1519219fd560ca64aa0259f06de6f5
+SHA256: a67a7352db9cf5d17d8cac79b50eb63047ea42405ace387a698ab6af6c88f52f
+
+Package: agneax-statusbar
+Version: 0.9.4-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.com>
+Installed-Size: 731
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
+Conflicts: cutefish-statusbar
+Replaces: cutefish-statusbar
+Provides: cutefish-statusbar
+Section: x11
+Priority: optional
+Homepage: https://github.com/agneax/statusbar
+Description: AgneaX OS Statusbar
+ Modern and elegant top status bar for AgneaX Desktop Environment.
+ Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
+Filename: pool/main/agneax-statusbar_0.9.4-1_amd64.deb
+Size: 189844
+MD5sum: 09ae2ae14945a3f3849f33e7ba67e17c
+SHA1: 07027daeb5dbdacebc159e2c3c843c091c122537
+SHA256: f6ab94b571638872ecab90058c9f0702eaaa09be041e70697c431bc58bf6e88e
 
 Package: agneax-videoplayer
 Version: 1.0.2-1
