@@ -124,6 +124,28 @@ MD5sum: 09ae2ae14945a3f3849f33e7ba67e17c
 SHA1: 07027daeb5dbdacebc159e2c3c843c091c122537
 SHA256: f6ab94b571638872ecab90058c9f0702eaaa09be041e70697c431bc58bf6e88e
 
+Package: agneax-updator
+Version: 0.9.2-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 360
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 4.1.1)
+Recommends: agniui | fishui
+Conflicts: cutefish-updator
+Replaces: cutefish-updator
+Provides: cutefish-updator (= 0.9.2-1)
+Section: utils
+Priority: optional
+Homepage: https://github.com/agneax/updator
+Description: AgneaX OS System Updater
+ System update manager and package upgrade tool for AgneaX OS.
+ Built with Qt5, QApt, and AgniUI.
+Filename: pool/main/agneax-updator_0.9.2-1_amd64.deb
+Size: 287620
+MD5sum: 807a4e20c65f3f53220f60d1617de0ec
+SHA1: 00bbb43d90630942d0adbcf40d969c21ede7b5fa
+SHA256: d4b62bfbc793190a8c168592c906307b0b7c1a3909ab632640440327b9a9e4fb
+
 Package: agneax-videoplayer
 Version: 1.0.2-1
 Architecture: amd64
