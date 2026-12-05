@@ -19,24 +19,24 @@ SHA1: 8722fae44399e01d35772f66956e6f0df98aa315
 SHA256: b29ef495085b4a99a3097c93df9a0359f6a92a20ceb4a56ba8b306036cdfcd93
 
 Package: agneax-core
-Version: 1.0.6-1
+Version: 1.0.7-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 1568
-Depends: accountsservice, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
+Installed-Size: 1572
+Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.6-1)
+Provides: agneax-core (= 1.0.7-1)
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
 Description: AgneaX OS System Components
  Core desktop session, window management integrations, and system daemons for AgneaX OS.
-Filename: pool/main/agneax-core_1.0.6-1_amd64.deb
-Size: 373870
-MD5sum: 09c1250ec728b9876b6316a26e706bf2
-SHA1: fdbbf7be0cd4996b64f71246bf4eecbd7efc2d9b
-SHA256: 0f029e9362a6026cd404cb1b772f5c3758ed373619e148ee0fb63fc783ce6f5e
+Filename: pool/main/agneax-core_1.0.7-1_amd64.deb
+Size: 375342
+MD5sum: 7c3907870a023d03ced6fee88ab60e2f
+SHA1: 01077c42e00c2ca448a9b17214e2fe1bca37718e
+SHA256: 90b24de5022fbd5fe8575fa81871e066deaae6f29f2f4120cc3d869449027608
 
 Package: agneax-daemon
 Version: 0.8.7-1
@@ -61,7 +61,7 @@ SHA1: b8a222c59775505b40cffd1d64e88e7870a9ebf7
 SHA256: 48a00c5f71112699464ac85c2752c9b5659159fc0ea1fc9ccebf796552298a2c
 
 Package: agneax-dock
-Version: 1.0.2-1
+Version: 1.0.3-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 291
@@ -76,11 +76,11 @@ Description: AgneaX OS Desktop Dock
  Modern, sleek, and high-performance desktop application dock for AgneaX OS.
  Features intelligent auto-hide, multi-monitor window management, smooth blur,
  drag-and-drop pinning, and native Trash integration.
-Filename: pool/main/agneax-dock_1.0.2-1_amd64.deb
-Size: 82406
-MD5sum: 2823fb32ed3b2c9fca3696536cdd246a
-SHA1: 2cc6e58f18468abe9cdfa194aca681bc8e235d8d
-SHA256: 62457c0bbc6312f9bd7206e7f8acd9d29ebff2f6f6ecb7851e9b8be20f2d4245
+Filename: pool/main/agneax-dock_1.0.3-1_amd64.deb
+Size: 82838
+MD5sum: adeea83fc6540427a406f0611a6da38c
+SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
+SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 
 Package: agneax-filemanager
 Version: 0.8.2-1
@@ -126,10 +126,10 @@ SHA1: 9d2dd2a7a3eee62487fd82a8bd35caa46152588e
 SHA256: 994f70f4f473ecbe228573086620d5e179d89bcc23403f5c009f8f9e8f55b45e
 
 Package: agneax-launcher
-Version: 1.0.5-1
+Version: 1.0.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 295
+Installed-Size: 299
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
 Conflicts: agneax-launcher
 Replaces: agneax-launcher
@@ -141,11 +141,11 @@ Description: AgneaX OS Full-screen Application Launcher
  Modern, sleek, and high-performance full-screen application launcher for AgneaX OS.
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
-Filename: pool/main/agneax-launcher_1.0.5-1_amd64.deb
-Size: 84090
-MD5sum: c4aaf82f740aade6f24c94045ccc5e67
-SHA1: 36b8fac5b595e424159b1fa8e8c3e4e2ab24e57d
-SHA256: 6ba748784437e27001a0b3b07c9516e5a21554544f1acf737ee8d140b9992882
+Filename: pool/main/agneax-launcher_1.0.6-1_amd64.deb
+Size: 84480
+MD5sum: 0c8b4fc1c03743603732b968390886ca
+SHA1: fabcb90d9f96de4bd1c4569b0975c0ded34419a8
+SHA256: 3b260e49d05ff7ed4f5ea22b1de15ae76b70902176cdc4c047718575b90de4d2
 
 Package: agneax-qt-plugins
 Version: 0.6.1-1
@@ -166,6 +166,26 @@ Size: 167718
 MD5sum: 1edd4456bf6fc907b9cc14801369a017
 SHA1: 5855846b1a0f4cebffaafe615ec59e925b8171dd
 SHA256: 903a20468d596ed15c52e09f5bccc32cc9bc989abb13c130de500a5a4f711478
+
+Package: agneax-screenlocker
+Version: 0.6.1-1
+Architecture: amd64
+Maintainer: AgneaX <support@agneax.com>
+Installed-Size: 153
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpam0g (>= 0.99.7.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6
+Conflicts: agneax-screenlocker
+Replaces: agneax-screenlocker
+Provides: agneax-screenlocker
+Section: x11
+Priority: optional
+Homepage: https://agneax.com
+Description: AgneaX Screen Locker
+ Screen locker for AgneaX Desktop Environment.
+Filename: pool/main/agneax-screenlocker_0.6.1-1_amd64.deb
+Size: 39678
+MD5sum: 9c3f31d21129fc2c4ab8f6656b79c313
+SHA1: d8c21bc9b5d2c095762242acf87921e60cd811dc
+SHA256: b776561af47ffe23e46fce49d2ce5ad353486a919b3ff6558d2e6f79fc96b5ce
 
 Package: agneax-screenshot
 Version: 0.9.4-1
