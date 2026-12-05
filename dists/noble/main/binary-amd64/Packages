@@ -1,10 +1,10 @@
 Package: agneax-calendar
-Version: 1.1.1-1
+Version: 1.1.2-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 168
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qtqml, qml-module-qtquick-window2
-Recommends: agniui | fishui
+Recommends: agniui | agniui
 Section: utils
 Priority: optional
 Homepage: https://agneax.com
@@ -12,41 +12,41 @@ Description: AgneaX OS Calendar & Schedule Planner
  Modern warm-glass calendar and schedule planner for AgneaX OS featuring
  Personal, Office, and Pro modes, Day/Week/Month views, Indian holidays,
  multi-timezone Pro rail, recurring events, and desktop notifications.
-Filename: pool/main/agneax-calendar_1.1.1-1_amd64.deb
-Size: 54158
-MD5sum: 8c2cebf06e8293bee1d144e2f629a1d3
-SHA1: 3d540d6ff6aeb9af47c646b678d4045d5194d681
-SHA256: 6aebf587b7111aea5f48092ec9070ca5146ab0b8423eea99a988b8eb692a8454
+Filename: pool/main/agneax-calendar_1.1.2-1_amd64.deb
+Size: 54214
+MD5sum: 0569952baa8c5f63ce35dbee912c6472
+SHA1: 8722fae44399e01d35772f66956e6f0df98aa315
+SHA256: b29ef495085b4a99a3097c93df9a0359f6a92a20ceb4a56ba8b306036cdfcd93
 
 Package: agneax-core
-Version: 1.0.5-1
+Version: 1.0.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 1617
+Installed-Size: 1568
 Depends: accountsservice, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
-Conflicts: cutefish-core
-Replaces: cutefish-core
-Provides: cutefish-core (= 1.0.5-1)
+Conflicts: agneax-core
+Replaces: agneax-core
+Provides: agneax-core (= 1.0.6-1)
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
 Description: AgneaX OS System Components
  Core desktop session, window management integrations, and system daemons for AgneaX OS.
-Filename: pool/main/agneax-core_1.0.5-1_amd64.deb
-Size: 378958
-MD5sum: 25c5bc11a9283668bd1cc3173bd27477
-SHA1: 61e1fb06b019eebdbf5a75ab1ae92f9b649b9df4
-SHA256: 33e81a5f23ce292a6562d2775e5ebd03ad9e945c6d378c7898e4140469b73547
+Filename: pool/main/agneax-core_1.0.6-1_amd64.deb
+Size: 373870
+MD5sum: 09c1250ec728b9876b6316a26e706bf2
+SHA1: fdbbf7be0cd4996b64f71246bf4eecbd7efc2d9b
+SHA256: 0f029e9362a6026cd404cb1b772f5c3758ed373619e148ee0fb63fc783ce6f5e
 
 Package: agneax-daemon
-Version: 0.8.5-1
+Version: 0.8.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 78
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
-Conflicts: cutefish-daemon
-Replaces: cutefish-daemon
-Provides: cutefish-daemon (= 0.8.5-1)
+Conflicts: agneax-daemon
+Replaces: agneax-daemon
+Provides: agneax-daemon (= 0.8.6-1)
 Section: admin
 Priority: optional
 Homepage: https://github.com/agneax/daemon
@@ -54,42 +54,64 @@ Description: AgneaX OS System Daemon
  Privileged background D-Bus service for application uninstallation, package
  transactions, and system state management in AgneaX OS.
  Harmonized with AgniUi and Qt desktop components.
-Filename: pool/main/agneax-daemon_0.8.5-1_amd64.deb
-Size: 19800
-MD5sum: 7ae07e9803f27168c42a18b61fb88bc5
-SHA1: f307b7b9fbd187f0cd88830c854f24ffc73aff45
-SHA256: 151ea514e4b9204db80eaefc21b4a40460e257bf8403bab87cd6e9c9f92db1e1
+Filename: pool/main/agneax-daemon_0.8.6-1_amd64.deb
+Size: 19840
+MD5sum: 0e990040162865058e8bd38267c83ce5
+SHA1: 992a8d4441884f36174eb8f4315512398a84d283
+SHA256: f4b4a764ee12e7e0b1104066291410a854436bcaf6392581567d4b7e145e92bd
+
+Package: agneax-dock
+Version: 1.0.2-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 291
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtgraphicaleffects, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 4.1.1)
+Conflicts: agneax-dock
+Replaces: agneax-dock
+Provides: agneax-dock
+Section: x11
+Priority: optional
+Homepage: https://github.com/agneax/dock
+Description: AgneaX OS Desktop Dock
+ Modern, sleek, and high-performance desktop application dock for AgneaX OS.
+ Features intelligent auto-hide, multi-monitor window management, smooth blur,
+ drag-and-drop pinning, and native Trash integration.
+Filename: pool/main/agneax-dock_1.0.2-1_amd64.deb
+Size: 82406
+MD5sum: 2823fb32ed3b2c9fca3696536cdd246a
+SHA1: 2cc6e58f18468abe9cdfa194aca681bc8e235d8d
+SHA256: 62457c0bbc6312f9bd7206e7f8acd9d29ebff2f6f6ecb7851e9b8be20f2d4245
 
 Package: agneax-filemanager
-Version: 0.8.0-1
+Version: 0.8.2-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
-Installed-Size: 1013
-Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.93.0), libkf5kiowidgets5 (>= 5.69.0), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 14), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
-Conflicts: cutefish-filemanager
-Replaces: cutefish-filemanager
-Provides: cutefish-filemanager
+Installed-Size: 1014
+Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.92.0), libkf5kiowidgets5 (>= 5.3.0+git20141101.0339), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
+Conflicts: agneax-filemanager
+Replaces: agneax-filemanager
+Provides: agneax-filemanager
 Section: utils
 Priority: optional
 Homepage: https://agneax.org
 Description: AgneaxOS File Manager
  Agneax File Manager, simple to use, beautiful, and retain the classic
  PC interactive design.
-Filename: pool/main/agneax-filemanager_0.8.0-1_amd64.deb
-Size: 245460
-MD5sum: 513e89185920cd6a0443848e0a8d37ff
-SHA1: 15b2410c8adbcf648637b3ebd0655c0c34e20e16
-SHA256: eac727c3d42ac7516709eb40db359b50167149be49cbb8d1699df4dffd6e7fee
+Filename: pool/main/agneax-filemanager_0.8.2-1_amd64.deb
+Size: 262480
+MD5sum: e29e4b5e931f3b5088f3fec022dbc10d
+SHA1: 177397d082a37d1c8352ab80781908f2d7d54f0d
+SHA256: beda0da16ee5602ca531b2143aeab220526772ec57f249c156df0fb0696dc61c
 
 Package: agneax-kit
-Version: 1.1.4-1
+Version: 1.1.5-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <developer@agneax.com>
-Installed-Size: 4081
+Installed-Size: 2054
 Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf5bluezqt6 (>= 5.77.0), libkf5coreaddons5 (>= 4.97.0), libkf5networkmanagerqt6 (>= 5.99.0), libkf5screen-bin (>= 4:5.17.5~), libkf5screen8 (>= 4:5.26.90), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.7.0) | libqt5quick5-gles (>= 5.7.0), libqt5sensors5 (>= 5.6.0), libqt5widgets5t64 (>= 5.1.0), libstdc++6 (>= 5), iw, hostapd, dnsmasq-base, bluez
-Conflicts: libcutefish
-Replaces: libcutefish
-Provides: agneaxkit, libagneaxkit, libcutefish (= 1.1.4-1)
+Conflicts: libagneax
+Replaces: libagneax
+Provides: agneaxkit, libagneax (= 1.1.5-1), libagneaxkit
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
@@ -97,21 +119,21 @@ Description: AgneaX OS System Library and Hardware Kit (AgneaxKit)
  Hardware abstraction layer, system services bridge, and QML extension
  plugins for AgneaX OS desktop environment (Accounts, Audio, Bluetooth,
  NetworkManagement, Screen, System, and MPRIS).
-Filename: pool/main/agneax-kit_1.1.4-1_amd64.deb
-Size: 523470
-MD5sum: 4c3535c1b2c56e5999715ff68759112a
-SHA1: 7a3b9aacb346f87d5b6b87700395db6644e24217
-SHA256: 71fe74d43d9629ea3407ad6ec6ad40e5da30325ded8516153c096f85bef33c73
+Filename: pool/main/agneax-kit_1.1.5-1_amd64.deb
+Size: 522578
+MD5sum: ad0fb4b63078501db8fd96a6e3ce57f1
+SHA1: 9d2dd2a7a3eee62487fd82a8bd35caa46152588e
+SHA256: 994f70f4f473ecbe228573086620d5e179d89bcc23403f5c009f8f9e8f55b45e
 
 Package: agneax-launcher
-Version: 1.0.4-1
+Version: 1.0.5-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 341
+Installed-Size: 295
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
-Conflicts: cutefish-launcher
-Replaces: cutefish-launcher
-Provides: cutefish-launcher
+Conflicts: agneax-launcher
+Replaces: agneax-launcher
+Provides: agneax-launcher
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/launcher
@@ -119,98 +141,118 @@ Description: AgneaX OS Full-screen Application Launcher
  Modern, sleek, and high-performance full-screen application launcher for AgneaX OS.
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
-Filename: pool/main/agneax-launcher_1.0.4-1_amd64.deb
-Size: 86124
-MD5sum: cceb33fa6b0eb516bca20ea9e524eac7
-SHA1: 40b7062319d4d7906a870dadbb9aa3994c747617
-SHA256: 5d5fc2d21442bb6bf1609c24f3adbd2d527ead8f999088119ee5b8679d80146e
+Filename: pool/main/agneax-launcher_1.0.5-1_amd64.deb
+Size: 84090
+MD5sum: c4aaf82f740aade6f24c94045ccc5e67
+SHA1: 36b8fac5b595e424159b1fa8e8c3e4e2ab24e57d
+SHA256: 6ba748784437e27001a0b3b07c9516e5a21554544f1acf737ee8d140b9992882
+
+Package: agneax-qt-plugins
+Version: 0.6.1-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 517
+Depends: libc6 (>= 2.29), libdbusmenu-qt5-2 (>= 0.3.2), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.69.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5quickcontrols2-5 (>= 5.9.0~rc), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libqt5xdgiconloader3 (>= 3.8.0), libstdc++6 (>= 5), qtbase-abi-5-15-13
+Conflicts: agneax-qt-plugins
+Replaces: agneax-qt-plugins
+Provides: agneax-qt-plugins (= 0.6.1-1)
+Section: devel
+Priority: optional
+Homepage: https://github.com/agneax/qt-plugins
+Description: AgneaX OS Qt Plugins
+ Qt platform theme, styles, and window integration plugins for AgneaX OS.
+Filename: pool/main/agneax-qt-plugins_0.6.1-1_amd64.deb
+Size: 167718
+MD5sum: 1edd4456bf6fc907b9cc14801369a017
+SHA1: 5855846b1a0f4cebffaafe615ec59e925b8171dd
+SHA256: 903a20468d596ed15c52e09f5bccc32cc9bc989abb13c130de500a5a4f711478
 
 Package: agneax-screenshot
-Version: 0.9.3-1
+Version: 0.9.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 136
+Installed-Size: 135
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5)
-Conflicts: cutefish-screenshot
-Replaces: cutefish-screenshot (<= 0.8)
-Provides: cutefish-screenshot
+Conflicts: agneax-screenshot
+Replaces: agneax-screenshot (<= 0.8)
+Provides: agneax-screenshot
 Section: utils
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaX OS Screenshot Tool
  Modern screenshot capture utility for AgneaX OS with cropping,
  clipboard support, and image export.
-Filename: pool/main/agneax-screenshot_0.9.3-1_amd64.deb
-Size: 28064
-MD5sum: 1c61a75c91ccc9f9b921b7e1f8fd602f
-SHA1: ce10deef46ca0cbe578983a62026b9e587321267
-SHA256: 4ee5b2779110b91b8de863d10475a9f0979f2d4383dfc9421794c5cdd8fd0518
+Filename: pool/main/agneax-screenshot_0.9.4-1_amd64.deb
+Size: 28046
+MD5sum: 888599d34063a01b1b1caac5c48a3fcd
+SHA1: 1b566ba2ef954d4bdd194a58a56e3b0859b80615
+SHA256: 3f7fe733db0c6cc25b684dc7172135507ba9be57e1924d99f260e6acc9a94bca
 
 Package: agneax-settings
-Version: 0.8.9-1
+Version: 0.8.10-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1774
+Installed-Size: 1760
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
-Conflicts: cutefish-settings
-Replaces: cutefish-settings
-Provides: cutefish-settings
+Conflicts: agneax-settings
+Replaces: agneax-settings
+Provides: agneax-settings
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.8.9-1_amd64.deb
-Size: 506688
-MD5sum: 7c20a9573cd18ee1621847394cd8ec2e
-SHA1: ba88f6a9cb17d0ebd8fd231c8933c6c7d6307ce7
-SHA256: 08e2a6366f000f3db5c7c3952a1087dfc683e9cec4fd5c6ba8ea2e9676fd0adb
+Filename: pool/main/agneax-settings_0.8.10-1_amd64.deb
+Size: 506822
+MD5sum: cc62ee08deb3a45c70ab3e40714335e4
+SHA1: bbb43fb746beac3e091b247337120c9ed382bf45
+SHA256: 8d1ad42379dbd5c8fe2b0392477117058aa41bb5373bce23ce14cf928b3590c1
 
 Package: agneax-statusbar
-Version: 0.9.7-1
+Version: 0.9.8-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 735
+Installed-Size: 730
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
-Conflicts: cutefish-statusbar
-Replaces: cutefish-statusbar
-Provides: cutefish-statusbar
+Conflicts: agneax-statusbar
+Replaces: agneax-statusbar
+Provides: agneax-statusbar
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
 Description: AgneaX OS Statusbar
  Modern and elegant top status bar for AgneaX Desktop Environment.
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
-Filename: pool/main/agneax-statusbar_0.9.7-1_amd64.deb
-Size: 190288
-MD5sum: 271127a9870a88e5e9fec25ee3371612
-SHA1: 1f868c689a66647605589db62bf0b8ec54dc0430
-SHA256: 1590bba6ce74edbe7a75b6a45a4f7205bde3af260924dadf74c98e5fa44692b7
+Filename: pool/main/agneax-statusbar_0.9.8-1_amd64.deb
+Size: 190174
+MD5sum: f358c282172016b14cc33e13c3c8cc2e
+SHA1: 9c1f498bc8dfcc9c61c0a794842ddafebdc4b4e7
+SHA256: 356f5bfa9d2c939cf80993fffbfa798578c37cb1af2c0285ea4b03488eca1d7d
 
 Package: agneax-updator
-Version: 0.9.2-1
+Version: 0.9.3-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 360
+Installed-Size: 353
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 4.1.1)
-Recommends: agniui | fishui
-Conflicts: cutefish-updator
-Replaces: cutefish-updator
-Provides: cutefish-updator (= 0.9.2-1)
+Recommends: agniui | agniui
+Conflicts: agneax-updator
+Replaces: agneax-updator
+Provides: agneax-updator (= 0.9.3-1)
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/updator
 Description: AgneaX OS System Updater
  System update manager and package upgrade tool for AgneaX OS.
  Built with Qt5, QApt, and AgniUI.
-Filename: pool/main/agneax-updator_0.9.2-1_amd64.deb
-Size: 287620
-MD5sum: 807a4e20c65f3f53220f60d1617de0ec
-SHA1: 00bbb43d90630942d0adbcf40d969c21ede7b5fa
-SHA256: d4b62bfbc793190a8c168592c906307b0b7c1a3909ab632640440327b9a9e4fb
+Filename: pool/main/agneax-updator_0.9.3-1_amd64.deb
+Size: 286460
+MD5sum: b2e3a8dcc36214d5d87e3f6713d7a6b7
+SHA1: e0b19bc48741a1843b092673fca8673584085bc9
+SHA256: 555847913ad0941a89c8115943a686fe5f454ec7a1de00ef909524f340c5312f
 
 Package: agneax-videoplayer
-Version: 1.0.2-1
+Version: 1.0.3-1
 Architecture: amd64
 Maintainer: Agneax Team <dev@agneax.org>
 Installed-Size: 281
@@ -220,9 +262,31 @@ Priority: optional
 Homepage: https://github.com/agneax/videoplayer
 Description: Video Player
  An open source modern video player built with Qt/QML and libmpv.
-Filename: pool/main/agneax-videoplayer_1.0.2-1_amd64.deb
-Size: 81966
-MD5sum: 51256c8b70d86e7ed882b76400fdefe5
-SHA1: 15187ca84a8802961628776c0e7e99ef6e401dd2
-SHA256: 2d59f7e61e3be9b240b7913843d878263f0da29deb0380b65574aa5626b82fb2
+Filename: pool/main/agneax-videoplayer_1.0.3-1_amd64.deb
+Size: 82030
+MD5sum: 1d8aaaf8213c25ef85bd338e4b0bde73
+SHA1: 2ceee26c67157de66e1a78398b67496565e8b072
+SHA256: 62916023840365c7736b50568f87a4b4ad86e69ca39362e1505591db39466cea
+
+Package: agniui
+Version: 1.0.2-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 913
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.69.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5qml5 (>= 5.4.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 4.5)
+Conflicts: agniui
+Replaces: agniui, libagniui-dev, libagniui0, qml-module-agniui
+Provides: agniui, libagniui-dev, libagniui0, qml-module-agniui
+Section: devel
+Priority: optional
+Homepage: https://github.com/agneax/agniui
+Description: AgneaX OS UI Toolkit (AgniUI)
+ Modern QtQuick/QML UI library and style engine for AgneaX OS desktop
+ environment, offering high-performance controls, frosted blur effects,
+ borderless window management, and native theme synchronization.
+Filename: pool/main/agniui_1.0.2-1_amd64.deb
+Size: 122896
+MD5sum: 52c77f3c96a157d61f4e5a7a3061cbb3
+SHA1: ff220e75fa5a5690f19999b0a89665bb80e799d7
+SHA256: ae057cbebaf5c99df5785b2762e3a32cc8ea6e3fe6f2fb22ed925cc490788431
 
