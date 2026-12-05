@@ -39,14 +39,14 @@ SHA1: fdbbf7be0cd4996b64f71246bf4eecbd7efc2d9b
 SHA256: 0f029e9362a6026cd404cb1b772f5c3758ed373619e148ee0fb63fc783ce6f5e
 
 Package: agneax-daemon
-Version: 0.8.6-1
+Version: 0.8.7-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 78
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
+Installed-Size: 80
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1), ufw, unattended-upgrades
 Conflicts: agneax-daemon
 Replaces: agneax-daemon
-Provides: agneax-daemon (= 0.8.6-1)
+Provides: agneax-daemon (= 0.8.7-1)
 Section: admin
 Priority: optional
 Homepage: https://github.com/agneax/daemon
@@ -54,11 +54,11 @@ Description: AgneaX OS System Daemon
  Privileged background D-Bus service for application uninstallation, package
  transactions, and system state management in AgneaX OS.
  Harmonized with AgniUi and Qt desktop components.
-Filename: pool/main/agneax-daemon_0.8.6-1_amd64.deb
-Size: 19840
-MD5sum: 0e990040162865058e8bd38267c83ce5
-SHA1: 992a8d4441884f36174eb8f4315512398a84d283
-SHA256: f4b4a764ee12e7e0b1104066291410a854436bcaf6392581567d4b7e145e92bd
+Filename: pool/main/agneax-daemon_0.8.7-1_amd64.deb
+Size: 20740
+MD5sum: 487d2fd41ee4b22c416b5ad478a1cb5f
+SHA1: b8a222c59775505b40cffd1d64e88e7870a9ebf7
+SHA256: 48a00c5f71112699464ac85c2752c9b5659159fc0ea1fc9ccebf796552298a2c
 
 Package: agneax-dock
 Version: 1.0.2-1
