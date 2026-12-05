@@ -1,9 +1,9 @@
 Package: agneax-calendar
-Version: 1.0.0-1
+Version: 1.1.1-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 147
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qtqml, qml-module-qtquick-window2
+Installed-Size: 168
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qtqml, qml-module-qtquick-window2
 Recommends: agniui | fishui
 Section: utils
 Priority: optional
@@ -12,11 +12,11 @@ Description: AgneaX OS Calendar & Schedule Planner
  Modern warm-glass calendar and schedule planner for AgneaX OS featuring
  Personal, Office, and Pro modes, Day/Week/Month views, Indian holidays,
  multi-timezone Pro rail, recurring events, and desktop notifications.
-Filename: pool/main/agneax-calendar_1.0.0-1_amd64.deb
-Size: 47672
-MD5sum: 3338486f503f71b142e21704d22e607b
-SHA1: a2740fc4f4d7fb0e3ef316b677765b3b049f7d92
-SHA256: 67ab50c6f232b547d62629fb0a2eef977cea2c53acef6166654e49d85b56f6ed
+Filename: pool/main/agneax-calendar_1.1.1-1_amd64.deb
+Size: 54158
+MD5sum: 8c2cebf06e8293bee1d144e2f629a1d3
+SHA1: 3d540d6ff6aeb9af47c646b678d4045d5194d681
+SHA256: 6aebf587b7111aea5f48092ec9070ca5146ab0b8423eea99a988b8eb692a8454
 
 Package: agneax-core
 Version: 1.0.5-1
