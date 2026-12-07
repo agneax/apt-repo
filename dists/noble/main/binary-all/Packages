@@ -1,0 +1,100 @@
+Package: agneax-cursor-themes
+Version: 0.5.2-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 83440
+Conflicts: agneax-cursor-themes
+Replaces: agneax-cursor-themes
+Provides: agneax-cursor-themes (= 0.5.2-1), cursor-themes (= 0.5.2-1)
+Section: gnome
+Priority: optional
+Homepage: https://github.com/agneax/cursor-themes
+Description: AgneaX OS Cursor Themes
+ High-resolution cursor theme suite for AgneaX OS with Dark and Light variants.
+ Includes AgneaX-Light and AgneaX-Dark cursor themes based on Bibata styling,
+ designed to harmonize with the AgniUI desktop aesthetic, with backward-compatibility
+ symlinks for legacy AgneaX desktop environments.
+Filename: pool/main/agneax-cursor-themes_0.5.2-1_all.deb
+Size: 5044952
+MD5sum: 35b976a6e1e793eb7ca4ff31f262c95b
+SHA1: f1f0f0d0458f809a13eea30dd07c6b0e5dd6f406
+SHA256: a644d0b8209e7266fad4df4c40b2364d6417d154b474c311d454a86b508d9098
+
+Package: agneax-gtk-themes
+Version: 0.7.2-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 2620
+Conflicts: agneax-gtk-themes
+Replaces: agneax-gtk-themes
+Provides: agneax-gtk-themes (= 0.7.2-1), gtk-themes (= 0.7.2-1)
+Section: gnome
+Priority: optional
+Homepage: https://github.com/agneax/gtk-themes
+Description: AgneaX OS GTK Themes
+ Clean modern GTK2, GTK3, and GTK4 themes with Light and Dark variants for AgneaX OS.
+ Harmonizes GTK application styling with AgniUi and Qt desktop apps.
+ Includes AgneaX, AgneaX-light, AgneaX-dark, as well as AgneaX compatibility themes.
+Filename: pool/main/agneax-gtk-themes_0.7.2-1_all_debian-11.deb
+Size: 94264
+MD5sum: ecd76c90eb50c7ff74c3dbfc5ee3b270
+SHA1: a9ea8db262367ee0192f15cba4342cfc7bcbfaa3
+SHA256: b5f6eddc1644e597c521a385397e698127802c3bcec3a9374349d13a4dd6146f
+
+Package: agneax-icon-theme
+Version: 1.0.1-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 67931
+Breaks: agneax-icon-theme (<< 1.0.1-1)
+Replaces: agneax-icon-theme (<< 1.0.1-1)
+Provides: agneax-icon-theme (= 1.0.1-1)
+Section: x11
+Priority: optional
+Homepage: https://agneax.org
+Description: AgneaX OS icon theme
+ Beautiful and modern icon theme for AgneaX OS based on Colloid.
+ Provides AgneaX, AgneaX-Light, and AgneaX-Dark icon themes with
+ full AgneaX desktop integration.
+Filename: pool/main/agneax-icon-theme_ubuntu24.04_all.deb
+Size: 5109604
+MD5sum: b42ca0973d3c1fe546b68584ee299933
+SHA1: e3547e7945ebbcfdcb59e29430c4d6041db1497b
+SHA256: 0890609d1b9e47f130e2ae4c50b6397985436ee7261568030dcad0d67c2ffac0
+
+Package: agneax-themes
+Version: 0.5.1-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 173
+Conflicts: agneax-plymouth-theme
+Replaces: agneax-plymouth-theme, plymouth-theme
+Provides: agneax-plymouth-theme (= 0.5.1-1), plymouth-theme-agneax (= 0.5.1-1), themes (= 0.5.1-1)
+Section: misc
+Priority: optional
+Homepage: https://github.com/agneax/themes
+Description: AgneaX OS System Themes & Plymouth Boot Splash
+ Official boot splash themes (agneax-logo, agneax-text) for AgneaX OS,
+ featuring living glow breathing aura and 30-FPS rotating spinner.
+Filename: pool/main/agneax-themes_0.5.1-1_all_debian-11.deb
+Size: 130280
+MD5sum: e7ced2966745c9abfac338624f1e146d
+SHA1: 8bc5b8d912a83045a42b36adb47b44de0c9f44b3
+SHA256: 875f18d7c4090fb77c113f256358628646ecb4ee1033c66b271fbc3cf5d3996a
+
+Package: agneax-wallpapers
+Version: 0.6.0-1
+Architecture: all
+Maintainer: AgneaX <support@agneax.com>
+Installed-Size: 18683
+Section: graphics
+Priority: optional
+Homepage: https://agneax.com
+Description: AgneaX Wallpapers
+ Official system wallpapers for AgneaX OS and desktop environment.
+Filename: pool/main/agneax-wallpapers_0.6.0-1_all.deb
+Size: 18676720
+MD5sum: 604b0bb384ab5f4dbf16064051f26a6e
+SHA1: a642eec3ec49bc04d04e03f1e5dc88cff1e7e436
+SHA256: 772cb81439fe81271bc9ca5e902ba132aee5c20584d6387932e34de9e548b2fc
+
