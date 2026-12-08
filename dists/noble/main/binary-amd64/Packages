@@ -105,24 +105,24 @@ SHA1: b51e7a9c97cb8802ccac2118bafa8a6f22ef6b54
 SHA256: db823ff60ba46a5770237d655d9afbfd73bb7428023fc34f61ea9b79495c4d38
 
 Package: agneax-core
-Version: 1.0.7-1
+Version: 1.0.8-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 1572
+Installed-Size: 1577
 Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.7-1)
+Provides: agneax-core (= 1.0.8-1)
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
 Description: AgneaX OS System Components
  Core desktop session, window management integrations, and system daemons for AgneaX OS.
-Filename: pool/main/agneax-core_1.0.7-1_amd64.deb
-Size: 375342
-MD5sum: 7c3907870a023d03ced6fee88ab60e2f
-SHA1: 01077c42e00c2ca448a9b17214e2fe1bca37718e
-SHA256: 90b24de5022fbd5fe8575fa81871e066deaae6f29f2f4120cc3d869449027608
+Filename: pool/main/agneax-core_1.0.8-1_amd64.deb
+Size: 376040
+MD5sum: ebe6b1d2c9ed52c3964c607b522b4842
+SHA1: 1918589375a13ced19c2cd7adbd4f82b30a886a2
+SHA256: c95d1fa800cd034bc093b076ded7e2e29ecde6ee4200bb37d19b19207161a7f5
 
 Package: agneax-daemon
 Version: 0.8.8-1
