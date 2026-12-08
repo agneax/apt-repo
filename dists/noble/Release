@@ -2,22 +2,22 @@ Origin: AgneaX OS
 Label: AgneaX
 Suite: noble
 Codename: noble
-Date: Tue, 08 Dec 2026 20:21:32 UTC
+Date: Tue, 08 Dec 2026 15:06:11 UTC
 Architectures: amd64 all
 Components: main
 Description: Official AgneaX OS Software Repository
 MD5Sum:
- 6c5d376f4a19d6e49b9d626b3343f75c 30076 main/binary-amd64/Packages
- 457dc039b6ad3d828df1d27b950a8109 7542 main/binary-amd64/Packages.gz
+ a7964eca8661cae2f2619eea32f6dc50 31054 main/binary-amd64/Packages
+ 5ef1ed0958d2ef2e035bcb2b93b96619 7789 main/binary-amd64/Packages.gz
  5efe1e6ebcd39e3faeb507d094509793 3840 main/binary-all/Packages
- 4772ad698c35b1a2009358086c8b4b73 1500 main/binary-all/Packages.gz
+ fd5eee028e41043f85f1265e4a972975 1500 main/binary-all/Packages.gz
 SHA1:
- 1b4954e498c743fe455fcee1e3fff46a6dc999a2 30076 main/binary-amd64/Packages
- 00b15088cc147b3fc02b43446127c926d2f835bc 7542 main/binary-amd64/Packages.gz
+ 50d7bcdd719cfa1ec21d0187d0b5473d47d405ab 31054 main/binary-amd64/Packages
+ 07b649d64b6269768185437b1602cf4f8c48d303 7789 main/binary-amd64/Packages.gz
  a7a19080116eccda9bf85f8af421b70962cfd4b6 3840 main/binary-all/Packages
- faf0a5b4f0679d60f509b8d4cdacc737b368ef78 1500 main/binary-all/Packages.gz
+ b13732c980052bbdf6df9aeec9cc9c444cbb3c1e 1500 main/binary-all/Packages.gz
 SHA256:
- 765f9cdf6a1dcc8672e7fcfb0b0c6277c01cdf3f0a3934123c859ae97dae7085 30076 main/binary-amd64/Packages
- d0d5d5338f4678c9bf7200a80b88580afa7c98037e76c50fd02514f19adf6474 7542 main/binary-amd64/Packages.gz
+ 13e7b9619aadd4a5ea77b88d55ab751f3f4054ce3de32d9a7332161688d3b2f8 31054 main/binary-amd64/Packages
+ 5f7245c9805fa728298f9fb420de47d2279efbaf06cf9e212866dcbe24f62bb4 7789 main/binary-amd64/Packages.gz
  cf3202af03c22cafd188d97da55ed348dbaddc4e27f9f1292e0f6c8deab47ecf 3840 main/binary-all/Packages
- 5d2db31c768f8cc6f2db59a11e0d80bd41c3402f9d8fb9c2bf35c2fc34b70793 1500 main/binary-all/Packages.gz
+ 42004ac18b9e11d1e432ab8d9e163873a8c26601c8a50b0b9de08cadae5536ac 1500 main/binary-all/Packages.gz
