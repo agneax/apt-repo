@@ -254,7 +254,7 @@ SHA1: a6e0ff8b224e64c1133f524504e159d6d0c1d52b
 SHA256: 8c40769bc4f249b49bf3844749146631ed0cb63aade4e7594871b8fb9e3eec9b
 
 Package: agneax-launcher
-Version: 1.0.6-1
+Version: 1.0.7-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 299
@@ -269,11 +269,11 @@ Description: AgneaX OS Full-screen Application Launcher
  Modern, sleek, and high-performance full-screen application launcher for AgneaX OS.
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
-Filename: pool/main/agneax-launcher_1.0.6-1_amd64.deb
-Size: 84480
-MD5sum: 0c8b4fc1c03743603732b968390886ca
-SHA1: fabcb90d9f96de4bd1c4569b0975c0ded34419a8
-SHA256: 3b260e49d05ff7ed4f5ea22b1de15ae76b70902176cdc4c047718575b90de4d2
+Filename: pool/main/agneax-launcher_1.0.7-1_amd64.deb
+Size: 84508
+MD5sum: e93c266f86836f8d95757801b1d3d031
+SHA1: 85eb3cc8d6de00543ab8e053edf847c6e5de0446
+SHA256: 92ca4627fd40b1608a007c26bacde71a89782c37d85f77a09d079f3a5094bf32
 
 Package: agneax-qt-plugins
 Version: 0.6.1-1
