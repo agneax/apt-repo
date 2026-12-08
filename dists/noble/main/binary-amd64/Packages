@@ -399,10 +399,10 @@ SHA1: 9c1f498bc8dfcc9c61c0a794842ddafebdc4b4e7
 SHA256: 356f5bfa9d2c939cf80993fffbfa798578c37cb1af2c0285ea4b03488eca1d7d
 
 Package: agneax-taskmanager
-Version: 1.0.9-1
+Version: 1.0.10-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 218
+Installed-Size: 234
 Depends: agniui, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qtquick-window2, qml-module-qtgraphicaleffects, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5)
 Section: utils
 Priority: optional
@@ -411,11 +411,11 @@ Description: AgneaX OS Task Manager
  Native Qt5/QML system monitor for AgneaX OS featuring processes,
  performance graphs, network & Wi-Fi telemetry, disk usage, startup
  apps, services, users, and details views.
-Filename: pool/main/agneax-taskmanager_1.0.9-1_amd64.deb
-Size: 69606
-MD5sum: c84591e0a6fb522a8d008629631cadd5
-SHA1: e91ef9237d33df040cda81501acb5fc5a88aa700
-SHA256: 71515ae364c4c50b5f7fa9513b84c6d65bd0eda793fa66f05be0a2835b09f552
+Filename: pool/main/agneax-taskmanager_1.0.10-1_amd64.deb
+Size: 70100
+MD5sum: 75c87161982df8deef826e2fa3df6bbd
+SHA1: 91e000f44c6627d53c3d67db95ebf14003e42591
+SHA256: 9ebab33d3794dd5f0540b717ffec009566266203a87cd13822893994b05a5fa2
 
 Package: agneax-terminal
 Version: 0.9.1-1
