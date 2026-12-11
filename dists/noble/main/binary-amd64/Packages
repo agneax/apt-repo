@@ -191,10 +191,10 @@ SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
 SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 
 Package: agneax-filemanager
-Version: 0.8.2-1
+Version: 0.9.0-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
-Installed-Size: 1014
+Installed-Size: 1054
 Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.92.0), libkf5kiowidgets5 (>= 5.3.0+git20141101.0339), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
 Conflicts: agneax-filemanager
 Replaces: agneax-filemanager
@@ -205,11 +205,11 @@ Homepage: https://agneax.org
 Description: AgneaxOS File Manager
  Agneax File Manager, simple to use, beautiful, and retain the classic
  PC interactive design.
-Filename: pool/main/agneax-filemanager_0.8.2-1_amd64.deb
-Size: 262480
-MD5sum: e29e4b5e931f3b5088f3fec022dbc10d
-SHA1: 177397d082a37d1c8352ab80781908f2d7d54f0d
-SHA256: beda0da16ee5602ca531b2143aeab220526772ec57f249c156df0fb0696dc61c
+Filename: pool/main/agneax-filemanager_0.9.0-1_amd64.deb
+Size: 283274
+MD5sum: 18bcd3757390785fed700c772af06042
+SHA1: d18f5cf8da90d1c2e2ba3e9f767ba081553bf9b1
+SHA256: 673c7bc3b1ca1cf6092ea2bab4fdcaf1eda9195fda176db0e9a0cd370bc737f2
 
 Package: agneax-kit
 Version: 1.1.5-1
