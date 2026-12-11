@@ -191,7 +191,7 @@ SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
 SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 
 Package: agneax-filemanager
-Version: 0.9.0-1
+Version: 0.9.1-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
 Installed-Size: 1054
@@ -205,11 +205,11 @@ Homepage: https://agneax.org
 Description: AgneaxOS File Manager
  Agneax File Manager, simple to use, beautiful, and retain the classic
  PC interactive design.
-Filename: pool/main/agneax-filemanager_0.9.0-1_amd64.deb
-Size: 283274
-MD5sum: 18bcd3757390785fed700c772af06042
-SHA1: d18f5cf8da90d1c2e2ba3e9f767ba081553bf9b1
-SHA256: 673c7bc3b1ca1cf6092ea2bab4fdcaf1eda9195fda176db0e9a0cd370bc737f2
+Filename: pool/main/agneax-filemanager_0.9.1-1_amd64.deb
+Size: 282710
+MD5sum: af1de8414429f92d1b03add7f0a84773
+SHA1: a9a40ec31ef3252ff845ef0871138e12a03dfa10
+SHA256: dfc95ec881104078b748540fe41b0b90f6a820386c30c2fffb8e9c0355b0dbe8
 
 Package: agneax-kit
 Version: 1.1.5-1
