@@ -2,22 +2,22 @@ Origin: AgneaX OS
 Label: AgneaX
 Suite: noble
 Codename: noble
-Date: Fri, 11 Dec 2026 15:42:03 UTC
+Date: Fri, 11 Dec 2026 15:56:13 UTC
 Architectures: amd64 all
 Components: main
 Description: Official AgneaX OS Software Repository
 MD5Sum:
- 7965c1ac346f6d7d5e0446fa2ec7531f 31086 main/binary-amd64/Packages
- 27ad51d1355f422e129573471c41c5a7 7795 main/binary-amd64/Packages.gz
- 5efe1e6ebcd39e3faeb507d094509793 3840 main/binary-all/Packages
- 6830fe18734e1127ab03a5a0b342209c 1500 main/binary-all/Packages.gz
+ 703348e3e21efdd3f6410712525ed06e 31089 main/binary-amd64/Packages
+ 1db74167a640cf79bf7cdc0ea683acbb 7793 main/binary-amd64/Packages.gz
+ 0dfbe8b38a9c2d2564f7225956270459 3830 main/binary-all/Packages
+ 84154bcaf6456b8ec68626eeb4c4bbe5 1504 main/binary-all/Packages.gz
 SHA1:
- ff2c786033265950010ad6c28dc4b37d22230186 31086 main/binary-amd64/Packages
- a1eb749937aa94f5ff890735d9f9b0dc8d01aca2 7795 main/binary-amd64/Packages.gz
- a7a19080116eccda9bf85f8af421b70962cfd4b6 3840 main/binary-all/Packages
- cf7a6f3b705cd79eaf045e0c93527bd8503e299e 1500 main/binary-all/Packages.gz
+ 78d0dc93805b1ec7c20ceb8cedd0d663b7740da2 31089 main/binary-amd64/Packages
+ 5648b56130db4c6b37a037802f51b397e01d6ce9 7793 main/binary-amd64/Packages.gz
+ 8be004c6d9d7677aa930fe074b8e1c64a0895c93 3830 main/binary-all/Packages
+ 5a3c196b3beaa1864f1abde17c4db8d7258499cb 1504 main/binary-all/Packages.gz
 SHA256:
- 83f53ed52f9358d32002234685b81f3b97b9ead78bccbff19f71ec7132b3bd95 31086 main/binary-amd64/Packages
- 11df57629dc3919628905a2e25a57adfbcb40b8cc29c2b0c34bcd75e7398719b 7795 main/binary-amd64/Packages.gz
- cf3202af03c22cafd188d97da55ed348dbaddc4e27f9f1292e0f6c8deab47ecf 3840 main/binary-all/Packages
- 0350fda0cb25255e0530090d1f280b8bef3dd11b91a9dc6492b79db7cbf068cc 1500 main/binary-all/Packages.gz
+ 60145b4ab373e48b534077ef3a3b656ea5a3b080663371d23c2af362c7c900cb 31089 main/binary-amd64/Packages
+ a47ff09b81d17ae86702edffe46b633bd43fc78519965cc43f21deb1229c96c0 7793 main/binary-amd64/Packages.gz
+ 452f13037336d43b6e643ec7cf2edd3532771aaa762f16b1e2e2621c39527f08 3830 main/binary-all/Packages
+ 0e89623ef53f51714d3bc2de6de36a14a3c75944d63b300de77f8097fc2aed2b 1504 main/binary-all/Packages.gz

@@ -21,13 +21,13 @@ SHA1: f1f0f0d0458f809a13eea30dd07c6b0e5dd6f406
 SHA256: a644d0b8209e7266fad4df4c40b2364d6417d154b474c311d454a86b508d9098
 
 Package: agneax-gtk-themes
-Version: 0.7.2-1
+Version: 0.7.3-1
 Architecture: all
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 2620
+Installed-Size: 2573
 Conflicts: agneax-gtk-themes
 Replaces: agneax-gtk-themes
-Provides: agneax-gtk-themes (= 0.7.2-1), gtk-themes (= 0.7.2-1)
+Provides: agneax-gtk-themes (= 0.7.3-1), gtk-themes (= 0.7.3-1)
 Section: gnome
 Priority: optional
 Homepage: https://github.com/agneax/gtk-themes
@@ -35,11 +35,11 @@ Description: AgneaX OS GTK Themes
  Clean modern GTK2, GTK3, and GTK4 themes with Light and Dark variants for AgneaX OS.
  Harmonizes GTK application styling with AgniUi and Qt desktop apps.
  Includes AgneaX, AgneaX-light, AgneaX-dark, as well as AgneaX compatibility themes.
-Filename: pool/main/agneax-gtk-themes_0.7.2-1_all_debian-11.deb
-Size: 94264
-MD5sum: ecd76c90eb50c7ff74c3dbfc5ee3b270
-SHA1: a9ea8db262367ee0192f15cba4342cfc7bcbfaa3
-SHA256: b5f6eddc1644e597c521a385397e698127802c3bcec3a9374349d13a4dd6146f
+Filename: pool/main/agneax-gtk-themes_0.7.3-1_all.deb
+Size: 97790
+MD5sum: 1fd1e3e190c7f747ac60cab16ff66ab4
+SHA1: 22ebc9d41bc38e3b794ed76df6bb0b251db4301f
+SHA256: 8b8edb3fa5e706a206476307b0fb01cf02edbf8fbe39e30569b8e7e90db2daf0
 
 Package: agneax-icon-theme
 Version: 1.0.1-1
