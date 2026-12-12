@@ -358,7 +358,7 @@ SHA1: b34f5399f958326c31a3d8de71eceecff910e220
 SHA256: 6411b6efbeaae6a15278bebf749bf07983a7e1b90870d1a70163dbc91e853d16
 
 Package: agneax-settings
-Version: 0.9.3-1
+Version: 0.9.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1780
@@ -371,17 +371,17 @@ Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.9.3-1_amd64.deb
-Size: 519796
-MD5sum: a2c1410fda613c5d640a90dbea8032e4
-SHA1: 564ea27ac2c9d4087e72d86c6214419dd0f8a28e
-SHA256: 12d435fc0d7543b9ea45d323177c83d3694350a9269883e0a89dc2cc2c7d417a
+Filename: pool/main/agneax-settings_0.9.4-1_amd64.deb
+Size: 520280
+MD5sum: 097bd1a46a790ca80ee5490d73b7cfad
+SHA1: cdc1498845e6386c0ddccda4b790140268be0143
+SHA256: b07c864574de61933f64f2209e2940ad53c60ff3ed854504fcf19620bc3765db
 
 Package: agneax-statusbar
-Version: 0.9.8-1
+Version: 0.9.9-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 730
+Installed-Size: 738
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
@@ -392,11 +392,11 @@ Homepage: https://github.com/agneax/statusbar
 Description: AgneaX OS Statusbar
  Modern and elegant top status bar for AgneaX Desktop Environment.
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
-Filename: pool/main/agneax-statusbar_0.9.8-1_amd64.deb
-Size: 190174
-MD5sum: f358c282172016b14cc33e13c3c8cc2e
-SHA1: 9c1f498bc8dfcc9c61c0a794842ddafebdc4b4e7
-SHA256: 356f5bfa9d2c939cf80993fffbfa798578c37cb1af2c0285ea4b03488eca1d7d
+Filename: pool/main/agneax-statusbar_0.9.9-1_amd64.deb
+Size: 192922
+MD5sum: 32aba10689716cbaa924ec4b3e895c6a
+SHA1: 9b1029da6b7dabfe88fdd9619917ecb335ea9b2a
+SHA256: a217fcc6e9d77b2bb1a6d4823ee2e042842386e2b1d0a81cbe798e01b96940bb
 
 Package: agneax-taskmanager
 Version: 1.0.15-1
