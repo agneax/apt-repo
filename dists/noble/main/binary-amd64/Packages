@@ -358,10 +358,10 @@ SHA1: b34f5399f958326c31a3d8de71eceecff910e220
 SHA256: 6411b6efbeaae6a15278bebf749bf07983a7e1b90870d1a70163dbc91e853d16
 
 Package: agneax-settings
-Version: 0.9.4-1
+Version: 0.9.5-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1780
+Installed-Size: 1784
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings
 Replaces: agneax-settings
@@ -371,11 +371,11 @@ Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.9.4-1_amd64.deb
-Size: 520280
-MD5sum: 097bd1a46a790ca80ee5490d73b7cfad
-SHA1: cdc1498845e6386c0ddccda4b790140268be0143
-SHA256: b07c864574de61933f64f2209e2940ad53c60ff3ed854504fcf19620bc3765db
+Filename: pool/main/agneax-settings_0.9.5-1_amd64.deb
+Size: 521006
+MD5sum: 0cc1cb0d309bec004a1a8f084cd155fd
+SHA1: e4f3b78fdf1b870a405075a74a3b739ddb486f98
+SHA256: 16b5cb0a6b727ad91ba5c5b209a286549054c356b2f5b5c190bd79d7be8298f4
 
 Package: agneax-statusbar
 Version: 0.9.9-1
