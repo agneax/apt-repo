@@ -105,24 +105,24 @@ SHA1: b51e7a9c97cb8802ccac2118bafa8a6f22ef6b54
 SHA256: db823ff60ba46a5770237d655d9afbfd73bb7428023fc34f61ea9b79495c4d38
 
 Package: agneax-core
-Version: 1.0.11-1
+Version: 1.0.12-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 1577
 Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.11-1)
+Provides: agneax-core (= 1.0.12-1)
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
 Description: AgneaX OS System Components
  Core desktop session, window management integrations, and system daemons for AgneaX OS.
-Filename: pool/main/agneax-core_1.0.11-1_amd64.deb
-Size: 376506
-MD5sum: a882a7ef6e57a28be751da35ee4542c4
-SHA1: 91850afb561d6911e5797ee87e4297f52da4856a
-SHA256: ec1f3eb0874dfe08644b095a08a5e0689d075e42724ba6a7ed7af75b3c8edf80
+Filename: pool/main/agneax-core_1.0.12-1_amd64.deb
+Size: 377118
+MD5sum: 0cc1ff329b8669be5257a127d1bcc0d6
+SHA1: 30957c0d620d8e8560932de3e62e1d8087979c1e
+SHA256: 8fe7b07ff690d034f3498e1a8911f97bb38afbe7ac453234ee37e2d57492fcd0
 
 Package: agneax-daemon
 Version: 0.8.8-1
@@ -191,10 +191,10 @@ SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
 SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 
 Package: agneax-filemanager
-Version: 0.9.5-1
+Version: 0.9.6-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
-Installed-Size: 1126
+Installed-Size: 1142
 Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.92.0), libkf5kiowidgets5 (>= 5.3.0+git20141101.0339), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
 Conflicts: agneax-filemanager
 Replaces: agneax-filemanager
@@ -205,11 +205,11 @@ Homepage: https://agneax.org
 Description: AgneaxOS File Manager
  Agneax File Manager, simple to use, beautiful, and retain the classic
  PC interactive design.
-Filename: pool/main/agneax-filemanager_0.9.5-1_amd64.deb
-Size: 307168
-MD5sum: 2e6eda92511c39dcdd7ddca2e72fc7dd
-SHA1: d6d4572902bd49df74bf30084429ff9b29dfa4f3
-SHA256: 7d6f2f10366cb1fad05bee8b9fa292f9cfbc92aae0d342ca6f344f92bd14f70c
+Filename: pool/main/agneax-filemanager_0.9.6-1_amd64.deb
+Size: 307662
+MD5sum: da7509d6f87b46126d6e3fa80e05100d
+SHA1: eb527abaa8d47e6c883d9431535478720cbe9472
+SHA256: 28063c6a9a3d8f950659c723e3ce6f5b304a54f0eb6b6d3a65f19b6a88601b14
 
 Package: agneax-kit
 Version: 1.1.5-1
