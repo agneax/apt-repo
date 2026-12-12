@@ -422,7 +422,7 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.9-1
+Version: 0.9.10-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1809
@@ -430,11 +430,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.9-1_amd64.deb
-Size: 530822
-MD5sum: 16ff9f762acadf25a42153ba6b721682
-SHA1: 7df520907579d9948befd0f800960fc0a6560449
-SHA256: 27c8db8b90ce558c6da6878547652902c20451a15801510abbe031726177c649
+Filename: pool/main/agneax-settings_0.9.10-1_amd64.deb
+Size: 530880
+MD5sum: fb841e994cea2f24dddaab088cb02690
+SHA1: 9b45a5a39193d0d5e53858ab021576e3b6b0a0df
+SHA256: b67a972abe6b42486cafe9a60cdbd5ef2ee223d7a613881bbd4652cfcd631e42
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
