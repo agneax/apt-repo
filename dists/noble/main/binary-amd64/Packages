@@ -372,10 +372,10 @@ Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 Filename: pool/main/agneax-settings_0.9.1-1_amd64.deb
-Size: 516978
-MD5sum: 73be083dcaabb7849050b5df1562d8f0
-SHA1: 77b9cd0297ac2a5d1d63ff2895a771632bdc91cf
-SHA256: 3e11d74b72f42920607913b0708d9894c6bed8ee71b95136f447911198d8d8ca
+Size: 516850
+MD5sum: 3cf333a9ccbcbe1c0491fa75edbf3928
+SHA1: 383621a90f52a0ab7f5bbe54eec095de69209e06
+SHA256: 3a42d5357da0aea969d040dfbe55d2ec76d095b532ce0a871a8ec3f70d0b76e8
 
 Package: agneax-statusbar
 Version: 0.9.8-1
