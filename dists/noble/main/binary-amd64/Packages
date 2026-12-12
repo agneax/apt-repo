@@ -1,26 +1,3 @@
-Package: agneax-imageviewer
-Version: 1.0.8-1
-Architecture: amd64
-Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 155
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agniui | agniui, qml-module-qtquick2 | qml6-module-qtquick, qml-module-qtquick-controls2 | qml6-module-qtquick-controls, qml-module-qtquick-layouts | qml6-module-qtquick-layouts, qml-module-qtquick-window2 | qml6-module-qtquick-window
-Conflicts: gthumb
-Replaces: gthumb
-Provides: gthumb, image-viewer
-Section: graphics
-Priority: optional
-Homepage: https://agneax.org
-Description: AgneaX OS Image Viewer
- Fast, elegant, hardware-accelerated image viewer, editor, and organizer for AgneaX OS.
- Dual compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble Numbat).
- Features smooth pinch-to-zoom, pan, rotation, flip, filmstrip carousel,
- basic color/contrast/brightness adjustments, and wallpaper integration.
-Filename: pool/main/agneax-imageviewer_1.0.8-1_ubuntu-24.04_amd64.deb
-Size: 40284
-MD5sum: b98f065d8263e99e348ba82a1ef53229
-SHA1: 01a6ceddd812c1c1605129226de25f77c6c083d2
-SHA256: cd7f232be32cc19b3021ba8fd2ae514d1f7674e71c96ac4cd53d44b8a1a0ff74
-
 Package: agneax-appmotor
 Version: 0.7.2-1
 Architecture: amd64
@@ -30,6 +7,11 @@ Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libdbus-1-3 (>= 1.9.14), libgcc-s
 Conflicts: agneax-appmotor, appmotor
 Replaces: agneax-appmotor, appmotor
 Provides: agneax-appmotor (= 0.7.2-1), appmotor
+Filename: pool/main/agneax-appmotor_0.7.2-1_ubuntu-24.04_amd64.deb
+Size: 65350
+MD5sum: e25a58a8763d703b578e2f91d9b4bc7b
+SHA1: 49e8dfd7baa6c9ad1a386df66b701508e75ccc18
+SHA256: e72e3d3302a267f5be9b8ce81f631a9248739e83cb36f5a89b251bdad8300424
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/appmotor
@@ -37,11 +19,6 @@ Description: AgneaX Application Launch Accelerator (AppMotor)
  AgneaX AppMotor is an application launch booster daemon designed for
  AgneaX OS. It dramatically reduces cold-start latency of Qt/QML applications
  by pre-forking processes and pre-loading shared frameworks into memory.
-Filename: pool/main/agneax-appmotor_0.7.2-1_ubuntu-24.04_amd64.deb
-Size: 65350
-MD5sum: e25a58a8763d703b578e2f91d9b4bc7b
-SHA1: 49e8dfd7baa6c9ad1a386df66b701508e75ccc18
-SHA256: e72e3d3302a267f5be9b8ce81f631a9248739e83cb36f5a89b251bdad8300424
 
 Package: agneax-calculator
 Version: 0.6.2-1
@@ -50,6 +27,11 @@ Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 329
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 13.1), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs
 Recommends: agniui | agniui
+Filename: pool/main/agneax-calculator_ubuntu24.04_amd64.deb
+Size: 110252
+MD5sum: 14bef7dcf4249d38fc3b352298b4b736
+SHA1: 30c11107e13e95b5d524ebec8174dd073f2400c3
+SHA256: baca89159a60d75a9c37dfe74a2be1b11b1a9f86b834971078e3314505cc976a
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/calculator
@@ -58,11 +40,6 @@ Description: AgneaX Desktop Calculator
  crafted for the AgneaX Desktop Environment using Qt Quick and C++.
  It provides arithmetic operations, expression history, real-time
  evaluation, and seamless dark and light theme integration.
-Filename: pool/main/agneax-calculator_ubuntu24.04_amd64.deb
-Size: 110252
-MD5sum: 14bef7dcf4249d38fc3b352298b4b736
-SHA1: 30c11107e13e95b5d524ebec8174dd073f2400c3
-SHA256: baca89159a60d75a9c37dfe74a2be1b11b1a9f86b834971078e3314505cc976a
 
 Package: agneax-calendar
 Version: 1.1.2-1
@@ -71,6 +48,11 @@ Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 168
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qtqml, qml-module-qtquick-window2
 Recommends: agniui | agniui
+Filename: pool/main/agneax-calendar_1.1.2-1_amd64.deb
+Size: 54214
+MD5sum: 0569952baa8c5f63ce35dbee912c6472
+SHA1: 8722fae44399e01d35772f66956e6f0df98aa315
+SHA256: b29ef495085b4a99a3097c93df9a0359f6a92a20ceb4a56ba8b306036cdfcd93
 Section: utils
 Priority: optional
 Homepage: https://agneax.com
@@ -78,11 +60,6 @@ Description: AgneaX OS Calendar & Schedule Planner
  Modern warm-glass calendar and schedule planner for AgneaX OS featuring
  Personal, Office, and Pro modes, Day/Week/Month views, Indian holidays,
  multi-timezone Pro rail, recurring events, and desktop notifications.
-Filename: pool/main/agneax-calendar_1.1.2-1_amd64.deb
-Size: 54214
-MD5sum: 0569952baa8c5f63ce35dbee912c6472
-SHA1: 8722fae44399e01d35772f66956e6f0df98aa315
-SHA256: b29ef495085b4a99a3097c93df9a0359f6a92a20ceb4a56ba8b306036cdfcd93
 
 Package: agneax-camera
 Version: 1.0.3-1
@@ -92,17 +69,17 @@ Installed-Size: 146
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2), libqt5multimedia5 (>= 5.6.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.9.0~beta) | libqt5quick5-gles (>= 5.9.0~beta), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agniui | agniui, qml-module-qtmultimedia | qml6-module-qtmultimedia, qml-module-qtquick-controls2 | qml6-module-qtquick-controls, qml-module-qtquick-layouts | qml6-module-qtquick-layouts, libqt5multimedia5-plugins, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly, gstreamer1.0-libav
 Replaces: cheese
 Provides: camera, cheese
+Filename: pool/main/agneax-camera_1.0.3-1_ubuntu-24.04_amd64.deb
+Size: 46562
+MD5sum: f66432af0ec55b47e5532938a8a6c134
+SHA1: b51e7a9c97cb8802ccac2118bafa8a6f22ef6b54
+SHA256: db823ff60ba46a5770237d655d9afbfd73bb7428023fc34f61ea9b79495c4d38
 Section: video
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaX OS Camera Application
  Native Creator Studio camera application for AgneaX OS and Linux.
  Allows taking photos, recording HD video, zoom, exposure, filters, and audio level monitoring.
-Filename: pool/main/agneax-camera_1.0.3-1_ubuntu-24.04_amd64.deb
-Size: 46562
-MD5sum: f66432af0ec55b47e5532938a8a6c134
-SHA1: b51e7a9c97cb8802ccac2118bafa8a6f22ef6b54
-SHA256: db823ff60ba46a5770237d655d9afbfd73bb7428023fc34f61ea9b79495c4d38
 
 Package: agneax-core
 Version: 1.0.12-1
@@ -113,16 +90,38 @@ Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml
 Conflicts: agneax-core
 Replaces: agneax-core
 Provides: agneax-core (= 1.0.12-1)
-Section: devel
-Priority: optional
-Homepage: https://github.com/agneax/core
-Description: AgneaX OS System Components
- Core desktop session, window management integrations, and system daemons for AgneaX OS.
 Filename: pool/main/agneax-core_1.0.12-1_amd64.deb
 Size: 377118
 MD5sum: 0cc1ff329b8669be5257a127d1bcc0d6
 SHA1: 30957c0d620d8e8560932de3e62e1d8087979c1e
 SHA256: 8fe7b07ff690d034f3498e1a8911f97bb38afbe7ac453234ee37e2d57492fcd0
+Section: devel
+Priority: optional
+Homepage: https://github.com/agneax/core
+Description: AgneaX OS System Components
+ Core desktop session, window management integrations, and system daemons for AgneaX OS.
+
+Package: agneax-cursor-themes
+Version: 0.5.2-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 83440
+Conflicts: agneax-cursor-themes
+Replaces: agneax-cursor-themes
+Provides: agneax-cursor-themes (= 0.5.2-1), cursor-themes (= 0.5.2-1)
+Filename: pool/main/agneax-cursor-themes_0.5.2-1_all.deb
+Size: 5044952
+MD5sum: 35b976a6e1e793eb7ca4ff31f262c95b
+SHA1: f1f0f0d0458f809a13eea30dd07c6b0e5dd6f406
+SHA256: a644d0b8209e7266fad4df4c40b2364d6417d154b474c311d454a86b508d9098
+Section: gnome
+Priority: optional
+Homepage: https://github.com/agneax/cursor-themes
+Description: AgneaX OS Cursor Themes
+ High-resolution cursor theme suite for AgneaX OS with Dark and Light variants.
+ Includes AgneaX-Light and AgneaX-Dark cursor themes based on Bibata styling,
+ designed to harmonize with the AgniUI desktop aesthetic, with backward-compatibility
+ symlinks for legacy AgneaX desktop environments.
 
 Package: agneax-daemon
 Version: 0.8.8-1
@@ -133,6 +132,11 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5
 Conflicts: agneax-daemon
 Replaces: agneax-daemon
 Provides: agneax-daemon (= 0.8.8-1)
+Filename: pool/main/agneax-daemon_0.8.8-1_amd64.deb
+Size: 21114
+MD5sum: ec9081f96d59ac0f485977a1f89b884a
+SHA1: 7ba8d49b837fd7080e32bbbbaf1b61318076d058
+SHA256: 2894b0de47181cf022103bd4925aa8d27280a2a1a4f7d35ca4c3336524da6ce4
 Section: admin
 Priority: optional
 Homepage: https://github.com/agneax/daemon
@@ -140,11 +144,6 @@ Description: AgneaX OS System Daemon
  Privileged background D-Bus service for application uninstallation, package
  transactions, and system state management in AgneaX OS.
  Harmonized with AgniUi and Qt desktop components.
-Filename: pool/main/agneax-daemon_0.8.8-1_amd64.deb
-Size: 21114
-MD5sum: ec9081f96d59ac0f485977a1f89b884a
-SHA1: 7ba8d49b837fd7080e32bbbbaf1b61318076d058
-SHA256: 2894b0de47181cf022103bd4925aa8d27280a2a1a4f7d35ca4c3336524da6ce4
 
 Package: agneax-debinstaller
 Version: 0.8.0-1
@@ -155,6 +154,11 @@ Depends: libapt-pkg6.0t64 (>= 0.8.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), lib
 Conflicts: agneax-debinstaller
 Replaces: agneax-debinstaller
 Provides: agneax-debinstaller (= 0.8.0-1)
+Filename: pool/main/agneax-debinstaller_0.8.0-1_ubuntu-24.04_amd64.deb
+Size: 34886
+MD5sum: 33f11550b45fd1108e962f34b44f31cb
+SHA1: 0d471fc7668d7d262fb2e1ad1ff7fc7a1add8801
+SHA256: 88479397217fe3f97e7a785482435d618ba961a922de0246e6ea3cd4fe4fa824
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/debinstaller
@@ -162,11 +166,6 @@ Description: Package Installer for AgneaX OS
  AgneaX Package Installer is a clean, modern graphical Debian package (.deb)
  installer designed for AgneaX OS. It provides intuitive package inspection,
  dependency resolution, and transaction tracking with real-time status reporting.
-Filename: pool/main/agneax-debinstaller_0.8.0-1_ubuntu-24.04_amd64.deb
-Size: 34886
-MD5sum: 33f11550b45fd1108e962f34b44f31cb
-SHA1: 0d471fc7668d7d262fb2e1ad1ff7fc7a1add8801
-SHA256: 88479397217fe3f97e7a785482435d618ba961a922de0246e6ea3cd4fe4fa824
 
 Package: agneax-dock
 Version: 1.0.3-1
@@ -177,6 +176,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-dock
 Replaces: agneax-dock
 Provides: agneax-dock
+Filename: pool/main/agneax-dock_1.0.3-1_amd64.deb
+Size: 82838
+MD5sum: adeea83fc6540427a406f0611a6da38c
+SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
+SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/dock
@@ -184,11 +188,6 @@ Description: AgneaX OS Desktop Dock
  Modern, sleek, and high-performance desktop application dock for AgneaX OS.
  Features intelligent auto-hide, multi-monitor window management, smooth blur,
  drag-and-drop pinning, and native Trash integration.
-Filename: pool/main/agneax-dock_1.0.3-1_amd64.deb
-Size: 82838
-MD5sum: adeea83fc6540427a406f0611a6da38c
-SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
-SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
 
 Package: agneax-filemanager
 Version: 0.9.6-1
@@ -199,17 +198,82 @@ Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.
 Conflicts: agneax-filemanager
 Replaces: agneax-filemanager
 Provides: agneax-filemanager
+Filename: pool/main/agneax-filemanager_0.9.6-1_amd64.deb
+Size: 307662
+MD5sum: da7509d6f87b46126d6e3fa80e05100d
+SHA1: eb527abaa8d47e6c883d9431535478720cbe9472
+SHA256: 28063c6a9a3d8f950659c723e3ce6f5b304a54f0eb6b6d3a65f19b6a88601b14
 Section: utils
 Priority: optional
 Homepage: https://agneax.org
 Description: AgneaxOS File Manager
  Agneax File Manager, simple to use, beautiful, and retain the classic
  PC interactive design.
-Filename: pool/main/agneax-filemanager_0.9.6-1_amd64.deb
-Size: 307662
-MD5sum: da7509d6f87b46126d6e3fa80e05100d
-SHA1: eb527abaa8d47e6c883d9431535478720cbe9472
-SHA256: 28063c6a9a3d8f950659c723e3ce6f5b304a54f0eb6b6d3a65f19b6a88601b14
+
+Package: agneax-gtk-themes
+Version: 0.7.3-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 2573
+Conflicts: agneax-gtk-themes
+Replaces: agneax-gtk-themes
+Provides: agneax-gtk-themes (= 0.7.3-1), gtk-themes (= 0.7.3-1)
+Filename: pool/main/agneax-gtk-themes_0.7.3-1_all.deb
+Size: 97790
+MD5sum: 1fd1e3e190c7f747ac60cab16ff66ab4
+SHA1: 22ebc9d41bc38e3b794ed76df6bb0b251db4301f
+SHA256: 8b8edb3fa5e706a206476307b0fb01cf02edbf8fbe39e30569b8e7e90db2daf0
+Section: gnome
+Priority: optional
+Homepage: https://github.com/agneax/gtk-themes
+Description: AgneaX OS GTK Themes
+ Clean modern GTK2, GTK3, and GTK4 themes with Light and Dark variants for AgneaX OS.
+ Harmonizes GTK application styling with AgniUi and Qt desktop apps.
+ Includes AgneaX, AgneaX-light, AgneaX-dark, as well as AgneaX compatibility themes.
+
+Package: agneax-icon-theme
+Version: 1.0.1-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 67931
+Breaks: agneax-icon-theme (<< 1.0.1-1)
+Replaces: agneax-icon-theme (<< 1.0.1-1)
+Provides: agneax-icon-theme (= 1.0.1-1)
+Filename: pool/main/agneax-icon-theme_ubuntu24.04_all.deb
+Size: 5109604
+MD5sum: b42ca0973d3c1fe546b68584ee299933
+SHA1: e3547e7945ebbcfdcb59e29430c4d6041db1497b
+SHA256: 0890609d1b9e47f130e2ae4c50b6397985436ee7261568030dcad0d67c2ffac0
+Section: x11
+Priority: optional
+Homepage: https://agneax.org
+Description: AgneaX OS icon theme
+ Beautiful and modern icon theme for AgneaX OS based on Colloid.
+ Provides AgneaX, AgneaX-Light, and AgneaX-Dark icon themes with
+ full AgneaX desktop integration.
+
+Package: agneax-imageviewer
+Version: 1.0.8-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 155
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agniui | agniui, qml-module-qtquick2 | qml6-module-qtquick, qml-module-qtquick-controls2 | qml6-module-qtquick-controls, qml-module-qtquick-layouts | qml6-module-qtquick-layouts, qml-module-qtquick-window2 | qml6-module-qtquick-window
+Conflicts: gthumb
+Replaces: gthumb
+Provides: gthumb, image-viewer
+Filename: pool/main/agneax-imageviewer_1.0.8-1_ubuntu-24.04_amd64.deb
+Size: 40284
+MD5sum: b98f065d8263e99e348ba82a1ef53229
+SHA1: 01a6ceddd812c1c1605129226de25f77c6c083d2
+SHA256: cd7f232be32cc19b3021ba8fd2ae514d1f7674e71c96ac4cd53d44b8a1a0ff74
+Section: graphics
+Priority: optional
+Homepage: https://agneax.org
+Description: AgneaX OS Image Viewer
+ Fast, elegant, hardware-accelerated image viewer, editor, and organizer for AgneaX OS.
+ Dual compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble Numbat).
+ Features smooth pinch-to-zoom, pan, rotation, flip, filmstrip carousel,
+ basic color/contrast/brightness adjustments, and wallpaper integration.
 
 Package: agneax-kit
 Version: 1.1.5-1
@@ -220,6 +284,11 @@ Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf
 Conflicts: libagneax
 Replaces: libagneax
 Provides: agneaxkit, libagneax (= 1.1.5-1), libagneaxkit
+Filename: pool/main/agneax-kit_1.1.5-1_amd64.deb
+Size: 522578
+MD5sum: ad0fb4b63078501db8fd96a6e3ce57f1
+SHA1: 9d2dd2a7a3eee62487fd82a8bd35caa46152588e
+SHA256: 994f70f4f473ecbe228573086620d5e179d89bcc23403f5c009f8f9e8f55b45e
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
@@ -227,11 +296,6 @@ Description: AgneaX OS System Library and Hardware Kit (AgneaxKit)
  Hardware abstraction layer, system services bridge, and QML extension
  plugins for AgneaX OS desktop environment (Accounts, Audio, Bluetooth,
  NetworkManagement, Screen, System, and MPRIS).
-Filename: pool/main/agneax-kit_1.1.5-1_amd64.deb
-Size: 522578
-MD5sum: ad0fb4b63078501db8fd96a6e3ce57f1
-SHA1: 9d2dd2a7a3eee62487fd82a8bd35caa46152588e
-SHA256: 994f70f4f473ecbe228573086620d5e179d89bcc23403f5c009f8f9e8f55b45e
 
 Package: agneax-kwin-plugins
 Version: 0.8.3-1
@@ -242,16 +306,16 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, libc6 (>= 2.4), libg
 Conflicts: agneax-kwin-plugins
 Replaces: agneax-kwin-plugins
 Provides: agneax-kwin-plugins (= 0.8.3-1)
-Section: x11
-Priority: optional
-Homepage: https://github.com/agneax/kwin-plugins
-Description: AgneaX OS KWin Plugins
- Window management scripts, effects, and tabbox thumbnail components for AgneaX OS.
 Filename: pool/main/agneax-kwin-plugins_0.8.3-1_amd64.deb
 Size: 24156
 MD5sum: e6353f146dab475d314fdb9574be1fe5
 SHA1: a6e0ff8b224e64c1133f524504e159d6d0c1d52b
 SHA256: 8c40769bc4f249b49bf3844749146631ed0cb63aade4e7594871b8fb9e3eec9b
+Section: x11
+Priority: optional
+Homepage: https://github.com/agneax/kwin-plugins
+Description: AgneaX OS KWin Plugins
+ Window management scripts, effects, and tabbox thumbnail components for AgneaX OS.
 
 Package: agneax-launcher
 Version: 1.0.7-1
@@ -262,6 +326,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-launcher
 Replaces: agneax-launcher
 Provides: agneax-launcher
+Filename: pool/main/agneax-launcher_1.0.7-1_amd64.deb
+Size: 84508
+MD5sum: e93c266f86836f8d95757801b1d3d031
+SHA1: 85eb3cc8d6de00543ab8e053edf847c6e5de0446
+SHA256: 92ca4627fd40b1608a007c26bacde71a89782c37d85f77a09d079f3a5094bf32
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/launcher
@@ -269,11 +338,6 @@ Description: AgneaX OS Full-screen Application Launcher
  Modern, sleek, and high-performance full-screen application launcher for AgneaX OS.
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
-Filename: pool/main/agneax-launcher_1.0.7-1_amd64.deb
-Size: 84508
-MD5sum: e93c266f86836f8d95757801b1d3d031
-SHA1: 85eb3cc8d6de00543ab8e053edf847c6e5de0446
-SHA256: 92ca4627fd40b1608a007c26bacde71a89782c37d85f77a09d079f3a5094bf32
 
 Package: agneax-qt-plugins
 Version: 0.6.1-1
@@ -284,16 +348,16 @@ Depends: libc6 (>= 2.29), libdbusmenu-qt5-2 (>= 0.3.2), libgcc-s1 (>= 3.3.1), li
 Conflicts: agneax-qt-plugins
 Replaces: agneax-qt-plugins
 Provides: agneax-qt-plugins (= 0.6.1-1)
-Section: devel
-Priority: optional
-Homepage: https://github.com/agneax/qt-plugins
-Description: AgneaX OS Qt Plugins
- Qt platform theme, styles, and window integration plugins for AgneaX OS.
 Filename: pool/main/agneax-qt-plugins_0.6.1-1_amd64.deb
 Size: 167718
 MD5sum: 1edd4456bf6fc907b9cc14801369a017
 SHA1: 5855846b1a0f4cebffaafe615ec59e925b8171dd
 SHA256: 903a20468d596ed15c52e09f5bccc32cc9bc989abb13c130de500a5a4f711478
+Section: devel
+Priority: optional
+Homepage: https://github.com/agneax/qt-plugins
+Description: AgneaX OS Qt Plugins
+ Qt platform theme, styles, and window integration plugins for AgneaX OS.
 
 Package: agneax-screenlocker
 Version: 0.6.1-1
@@ -304,16 +368,16 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-screenlocker
 Replaces: agneax-screenlocker
 Provides: agneax-screenlocker
-Section: x11
-Priority: optional
-Homepage: https://agneax.com
-Description: AgneaX Screen Locker
- Screen locker for AgneaX Desktop Environment.
 Filename: pool/main/agneax-screenlocker_0.6.1-1_amd64.deb
 Size: 39678
 MD5sum: 9c3f31d21129fc2c4ab8f6656b79c313
 SHA1: d8c21bc9b5d2c095762242acf87921e60cd811dc
 SHA256: b776561af47ffe23e46fce49d2ce5ad353486a919b3ff6558d2e6f79fc96b5ce
+Section: x11
+Priority: optional
+Homepage: https://agneax.com
+Description: AgneaX Screen Locker
+ Screen locker for AgneaX Desktop Environment.
 
 Package: agneax-screenshot
 Version: 0.9.4-1
@@ -324,17 +388,17 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-screenshot
 Replaces: agneax-screenshot (<= 0.8)
 Provides: agneax-screenshot
+Filename: pool/main/agneax-screenshot_0.9.4-1_amd64.deb
+Size: 28046
+MD5sum: 888599d34063a01b1b1caac5c48a3fcd
+SHA1: 1b566ba2ef954d4bdd194a58a56e3b0859b80615
+SHA256: 3f7fe733db0c6cc25b684dc7172135507ba9be57e1924d99f260e6acc9a94bca
 Section: utils
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaX OS Screenshot Tool
  Modern screenshot capture utility for AgneaX OS with cropping,
  clipboard support, and image export.
-Filename: pool/main/agneax-screenshot_0.9.4-1_amd64.deb
-Size: 28046
-MD5sum: 888599d34063a01b1b1caac5c48a3fcd
-SHA1: 1b566ba2ef954d4bdd194a58a56e3b0859b80615
-SHA256: 3f7fe733db0c6cc25b684dc7172135507ba9be57e1924d99f260e6acc9a94bca
 
 Package: agneax-sddm-theme
 Version: 0.6.0-1
@@ -345,37 +409,37 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-sddm-theme
 Replaces: agneax-sddm-theme
 Provides: agneax-sddm-theme
+Filename: pool/main/agneax-sddm-theme_ubuntu24.04_amd64.deb
+Size: 7566
+MD5sum: efb0131cfdc9b4b0ed814ba3d4991381
+SHA1: b34f5399f958326c31a3d8de71eceecff910e220
+SHA256: 6411b6efbeaae6a15278bebf749bf07983a7e1b90870d1a70163dbc91e853d16
 Section: x11
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaX OS SDDM Theme
  Sleek, modern and minimalist login screen theme designed for
  AgneaX OS using Qt Quick / QML and SDDM.
-Filename: pool/main/agneax-sddm-theme_ubuntu24.04_amd64.deb
-Size: 7566
-MD5sum: efb0131cfdc9b4b0ed814ba3d4991381
-SHA1: b34f5399f958326c31a3d8de71eceecff910e220
-SHA256: 6411b6efbeaae6a15278bebf749bf07983a7e1b90870d1a70163dbc91e853d16
 
 Package: agneax-settings
-Version: 0.9.8-1
+Version: 0.9.9-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1785
+Installed-Size: 1809
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
+Filename: pool/main/agneax-settings_0.9.9-1_amd64.deb
+Size: 530822
+MD5sum: 16ff9f762acadf25a42153ba6b721682
+SHA1: 7df520907579d9948befd0f800960fc0a6560449
+SHA256: 27c8db8b90ce558c6da6878547652902c20451a15801510abbe031726177c649
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.9.8-1_amd64.deb
-Size: 522212
-MD5sum: dec3fee0e02b0b4a57bc97044d957a4c
-SHA1: c42d469ab315ca152f85ad1bde3fdc720076f332
-SHA256: d835855d660dbf2b13360af3e89dcd8267ad09ca78a52cb73f7d8b35430e1332
 
 Package: agneax-statusbar
 Version: 0.9.10-1
@@ -386,17 +450,17 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0),
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
+Filename: pool/main/agneax-statusbar_0.9.10-1_amd64.deb
+Size: 193352
+MD5sum: 12ea1816de4aaa84d8cc005b6a50afe1
+SHA1: 7662bf92fba5ae29e78fe37d018d21e230cd977c
+SHA256: 8f843b23302b6ffcf8916b922435f70413417e8869a3b13368a7e5a75e8f0353
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
 Description: AgneaX OS Statusbar
  Modern and elegant top status bar for AgneaX Desktop Environment.
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
-Filename: pool/main/agneax-statusbar_0.9.10-1_amd64.deb
-Size: 193352
-MD5sum: 12ea1816de4aaa84d8cc005b6a50afe1
-SHA1: 7662bf92fba5ae29e78fe37d018d21e230cd977c
-SHA256: 8f843b23302b6ffcf8916b922435f70413417e8869a3b13368a7e5a75e8f0353
 
 Package: agneax-taskmanager
 Version: 1.0.15-1
@@ -404,6 +468,11 @@ Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 239
 Depends: agniui, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qtquick-window2, qml-module-qtgraphicaleffects, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5)
+Filename: pool/main/agneax-taskmanager_1.0.15-1_amd64.deb
+Size: 71122
+MD5sum: 730dcb67e561c3d486fdfc8f04ea73c7
+SHA1: 1b1c961f3bc336e7c3ce85aa8fc1fce086a0e736
+SHA256: 8a9f1f34812377a77cc3c7136a25951fd218d5fba02303e538837339755d71fe
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/task-manager
@@ -411,11 +480,6 @@ Description: AgneaX OS Task Manager
  Native Qt5/QML system monitor for AgneaX OS featuring processes,
  performance graphs, network & Wi-Fi telemetry, disk usage, startup
  apps, services, users, and details views.
-Filename: pool/main/agneax-taskmanager_1.0.15-1_amd64.deb
-Size: 71122
-MD5sum: 730dcb67e561c3d486fdfc8f04ea73c7
-SHA1: 1b1c961f3bc336e7c3ce85aa8fc1fce086a0e736
-SHA256: 8a9f1f34812377a77cc3c7136a25951fd218d5fba02303e538837339755d71fe
 
 Package: agneax-terminal
 Version: 0.9.1-1
@@ -426,17 +490,37 @@ Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libq
 Conflicts: agneax-terminal
 Replaces: agneax-terminal
 Provides: agneax-terminal
+Filename: pool/main/agneax-terminal_ubuntu24.04_amd64.deb
+Size: 259960
+MD5sum: 133f8d7b39aba98b3deb7f33241aef57
+SHA1: 40b07e6f1fc344ab3f995b56c30ee09b2a8a4222
+SHA256: e4063af26572cb2a060f837a62aaf166b4a7809154aa61e1fa9a47268393f425
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/terminal
 Description: AgneaX OS Terminal
  A modern, sleek, and lightweight terminal emulator for AgneaX OS.
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
-Filename: pool/main/agneax-terminal_ubuntu24.04_amd64.deb
-Size: 259960
-MD5sum: 133f8d7b39aba98b3deb7f33241aef57
-SHA1: 40b07e6f1fc344ab3f995b56c30ee09b2a8a4222
-SHA256: e4063af26572cb2a060f837a62aaf166b4a7809154aa61e1fa9a47268393f425
+
+Package: agneax-themes
+Version: 0.5.1-1
+Architecture: all
+Maintainer: AgneaX OS Team <support@agneax.org>
+Installed-Size: 173
+Conflicts: agneax-plymouth-theme
+Replaces: agneax-plymouth-theme, plymouth-theme
+Provides: agneax-plymouth-theme (= 0.5.1-1), plymouth-theme-agneax (= 0.5.1-1), themes (= 0.5.1-1)
+Filename: pool/main/agneax-themes_0.5.1-1_all_debian-11.deb
+Size: 130280
+MD5sum: e7ced2966745c9abfac338624f1e146d
+SHA1: 8bc5b8d912a83045a42b36adb47b44de0c9f44b3
+SHA256: 875f18d7c4090fb77c113f256358628646ecb4ee1033c66b271fbc3cf5d3996a
+Section: misc
+Priority: optional
+Homepage: https://github.com/agneax/themes
+Description: AgneaX OS System Themes & Plymouth Boot Splash
+ Official boot splash themes (agneax-logo, agneax-text) for AgneaX OS,
+ featuring living glow breathing aura and 30-FPS rotating spinner.
 
 Package: agneax-updator
 Version: 0.9.3-1
@@ -448,17 +532,17 @@ Recommends: agniui | agniui
 Conflicts: agneax-updator
 Replaces: agneax-updator
 Provides: agneax-updator (= 0.9.3-1)
+Filename: pool/main/agneax-updator_0.9.3-1_amd64.deb
+Size: 286460
+MD5sum: b2e3a8dcc36214d5d87e3f6713d7a6b7
+SHA1: e0b19bc48741a1843b092673fca8673584085bc9
+SHA256: 555847913ad0941a89c8115943a686fe5f454ec7a1de00ef909524f340c5312f
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/updator
 Description: AgneaX OS System Updater
  System update manager and package upgrade tool for AgneaX OS.
  Built with Qt5, QApt, and AgniUI.
-Filename: pool/main/agneax-updator_0.9.3-1_amd64.deb
-Size: 286460
-MD5sum: b2e3a8dcc36214d5d87e3f6713d7a6b7
-SHA1: e0b19bc48741a1843b092673fca8673584085bc9
-SHA256: 555847913ad0941a89c8115943a686fe5f454ec7a1de00ef909524f340c5312f
 
 Package: agneax-videoplayer
 Version: 1.0.3-1
@@ -466,35 +550,51 @@ Architecture: amd64
 Maintainer: Agneax Team <dev@agneax.org>
 Installed-Size: 281
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libmpv2 (>= 0.29), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.4.0) | libqt5quick5-gles (>= 5.4.0), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qtdeclarative-abi-5-15-13
-Section: video
-Priority: optional
-Homepage: https://github.com/agneax/videoplayer
-Description: Video Player
- An open source modern video player built with Qt/QML and libmpv.
 Filename: pool/main/agneax-videoplayer_1.0.3-1_amd64.deb
 Size: 82030
 MD5sum: 1d8aaaf8213c25ef85bd338e4b0bde73
 SHA1: 2ceee26c67157de66e1a78398b67496565e8b072
 SHA256: 62916023840365c7736b50568f87a4b4ad86e69ca39362e1505591db39466cea
+Section: video
+Priority: optional
+Homepage: https://github.com/agneax/videoplayer
+Description: Video Player
+ An open source modern video player built with Qt/QML and libmpv.
+
+Package: agneax-wallpapers
+Version: 0.6.0-1
+Architecture: all
+Maintainer: AgneaX <support@agneax.com>
+Installed-Size: 18683
+Filename: pool/main/agneax-wallpapers_0.6.0-1_all.deb
+Size: 18676720
+MD5sum: 604b0bb384ab5f4dbf16064051f26a6e
+SHA1: a642eec3ec49bc04d04e03f1e5dc88cff1e7e436
+SHA256: 772cb81439fe81271bc9ca5e902ba132aee5c20584d6387932e34de9e548b2fc
+Section: graphics
+Priority: optional
+Homepage: https://agneax.com
+Description: AgneaX Wallpapers
+ Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agni-store
 Version: 1.0.0
-Section: utils
-Priority: optional
 Architecture: amd64
-Installed-Size: 180528
 Maintainer: AgneaX <support@agneax.org>
-Homepage: https://github.com/agneax/agni-store
+Installed-Size: 180528
 Depends: libc6, libfontconfig1, libfreetype6, libx11-6, libxext6, libxrandr2, libxcursor1, libxi6, libxinerama1, libice6, libsm6, sudo, python3-tk | zenity | policykit-1
-Description: Agni Store - App Store & Package Manager
- Agni Store is a modern graphical software marketplace and package manager
- for AgneaX OS, providing fast native .deb app discovery, installation,
- updates, and removal in a clean Dark & Light Avalonia UI.
 Filename: pool/main/agni-store_1.0.0_amd64.deb
 Size: 56935088
 MD5sum: eab079b4d05945fb2178fb88c01acf32
 SHA1: 9326e172a70d1f6da25acd92f8e19c2d3b442bf1
 SHA256: 65d4e1b12a526678bee1799535be69d13c6a61365c3954eeb38e38b2f24f9a21
+Section: utils
+Priority: optional
+Homepage: https://github.com/agneax/agni-store
+Description: Agni Store - App Store & Package Manager
+ Agni Store is a modern graphical software marketplace and package manager
+ for AgneaX OS, providing fast native .deb app discovery, installation,
+ updates, and removal in a clean Dark & Light Avalonia UI.
 
 Package: agniui
 Version: 1.0.2-1
@@ -505,6 +605,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, libc6 (>= 2.14), lib
 Conflicts: agniui
 Replaces: agniui, libagniui-dev, libagniui0, qml-module-agniui
 Provides: agniui, libagniui-dev, libagniui0, qml-module-agniui
+Filename: pool/main/agniui_1.0.2-1_amd64.deb
+Size: 122896
+MD5sum: 52c77f3c96a157d61f4e5a7a3061cbb3
+SHA1: ff220e75fa5a5690f19999b0a89665bb80e799d7
+SHA256: ae057cbebaf5c99df5785b2762e3a32cc8ea6e3fe6f2fb22ed925cc490788431
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agniui
@@ -512,11 +617,6 @@ Description: AgneaX OS UI Toolkit (AgniUI)
  Modern QtQuick/QML UI library and style engine for AgneaX OS desktop
  environment, offering high-performance controls, frosted blur effects,
  borderless window management, and native theme synchronization.
-Filename: pool/main/agniui_1.0.2-1_amd64.deb
-Size: 122896
-MD5sum: 52c77f3c96a157d61f4e5a7a3061cbb3
-SHA1: ff220e75fa5a5690f19999b0a89665bb80e799d7
-SHA256: ae057cbebaf5c99df5785b2762e3a32cc8ea6e3fe6f2fb22ed925cc490788431
 
 Package: text-writer
 Version: 0.9.1-1
@@ -528,6 +628,11 @@ Recommends: agniui
 Breaks: texteditor (<< 1.0.0)
 Replaces: texteditor
 Provides: agneax-text-writer, texteditor
+Filename: pool/main/text-writer_ubuntu24.04_amd64.deb
+Size: 65464
+MD5sum: 852ed6ce3fa983f119f157042e86057c
+SHA1: f55a7792ca55400e7347edf1b5d6812e76943f5f
+SHA256: 1cec0c570258c58860b33771f590457c210583844da0c9ee975b7849fb4bc7dd
 Section: editors
 Priority: optional
 Homepage: https://github.com/agneax/text-writer
@@ -537,9 +642,4 @@ Description: AgneaX Desktop Text Writer
  Features include tabbed document editing, syntax highlighting powered
  by KSyntaxHighlighting, seamless dark/light theme integration, and responsive
  design.
-Filename: pool/main/text-writer_ubuntu24.04_amd64.deb
-Size: 65464
-MD5sum: 852ed6ce3fa983f119f157042e86057c
-SHA1: f55a7792ca55400e7347edf1b5d6812e76943f5f
-SHA256: 1cec0c570258c58860b33771f590457c210583844da0c9ee975b7849fb4bc7dd
 
