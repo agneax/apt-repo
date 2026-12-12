@@ -523,7 +523,7 @@ Description: AgneaX OS System Themes & Plymouth Boot Splash
  featuring living glow breathing aura and 30-FPS rotating spinner.
 
 Package: agneax-updator
-Version: 0.9.3-1
+Version: 0.9.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 353
@@ -531,12 +531,12 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqapt3 (>= 3.0.0), libqt5core5
 Recommends: agniui | agniui
 Conflicts: agneax-updator
 Replaces: agneax-updator
-Provides: agneax-updator (= 0.9.3-1)
-Filename: pool/main/agneax-updator_0.9.3-1_amd64.deb
-Size: 286460
-MD5sum: b2e3a8dcc36214d5d87e3f6713d7a6b7
-SHA1: e0b19bc48741a1843b092673fca8673584085bc9
-SHA256: 555847913ad0941a89c8115943a686fe5f454ec7a1de00ef909524f340c5312f
+Provides: agneax-updator (= 0.9.4-1)
+Filename: pool/main/agneax-updator_0.9.4-1_amd64.deb
+Size: 286652
+MD5sum: e34f3a33bd2fcb9e988e260fc9c539ec
+SHA1: 246323428990017122b3038b0c97cf5a9fb22dbe
+SHA256: 05db99add781e260356a98d78a1bb1d4cd9adbfe756bb4e79984ba3e0c8dd77b
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/updator
