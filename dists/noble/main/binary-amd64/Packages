@@ -358,7 +358,7 @@ SHA1: b34f5399f958326c31a3d8de71eceecff910e220
 SHA256: 6411b6efbeaae6a15278bebf749bf07983a7e1b90870d1a70163dbc91e853d16
 
 Package: agneax-settings
-Version: 0.9.5-1
+Version: 0.9.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1784
@@ -371,11 +371,11 @@ Priority: optional
 Homepage: https://agneax.com
 Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
-Filename: pool/main/agneax-settings_0.9.5-1_amd64.deb
-Size: 521006
-MD5sum: 0cc1cb0d309bec004a1a8f084cd155fd
-SHA1: e4f3b78fdf1b870a405075a74a3b739ddb486f98
-SHA256: 16b5cb0a6b727ad91ba5c5b209a286549054c356b2f5b5c190bd79d7be8298f4
+Filename: pool/main/agneax-settings_0.9.6-1_amd64.deb
+Size: 521646
+MD5sum: 0e7eef8f4f1f328fdac028a56ac70575
+SHA1: 477fd86616858105d728c055e63df22d705a1336
+SHA256: 78748aa3361594fef173d882c151fceeb27f22b711b13e872b2b942dd8948471
 
 Package: agneax-statusbar
 Version: 0.9.9-1
