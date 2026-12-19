@@ -422,7 +422,7 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.10-1
+Version: 0.9.11-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1809
@@ -430,11 +430,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.10-1_amd64.deb
-Size: 530880
-MD5sum: fb841e994cea2f24dddaab088cb02690
-SHA1: 9b45a5a39193d0d5e53858ab021576e3b6b0a0df
-SHA256: b67a972abe6b42486cafe9a60cdbd5ef2ee223d7a613881bbd4652cfcd631e42
+Filename: pool/main/agneax-settings_0.9.11-1_amd64.deb
+Size: 531090
+MD5sum: 70abc92f7cf907108083995d4256c74b
+SHA1: f544cb77b9f54efa41cdc9b09b9e32779a43bfa0
+SHA256: 6bacef0c5074d36c8f2c2b05935d11d9fe45b462a813baaccdac8e7b60c49378
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
@@ -442,7 +442,7 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.17-1
+Version: 0.9.18-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 799
@@ -450,11 +450,11 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0),
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.17-1_amd64.deb
-Size: 213528
-MD5sum: fbc52a4533fd097c200c68d1d131c5e8
-SHA1: 225f62dde906a9df10211199a5e0d89ea9c8dc60
-SHA256: 2b47f26a3229ca79efb26f22a6f5963d51afb3a9ec4e5ed74938dbe590d27487
+Filename: pool/main/agneax-statusbar_0.9.18-1_amd64.deb
+Size: 213858
+MD5sum: 3da550596fdac4418366e5770fa906ac
+SHA1: e779c77fa55b1995807fd2126190a4d3711ab60b
+SHA256: 6d92f426c6efdcfbc1d2b365716608810abfc45821d29f733abefa2371270292
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
