@@ -442,7 +442,7 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.20-1
+Version: 0.9.21-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 803
@@ -450,11 +450,11 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0),
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.20-1_amd64.deb
-Size: 216246
-MD5sum: 12d6fa22b9764e3fe3d73cee74297058
-SHA1: 805c2dec89760c6bfa250254da5a785597572e6a
-SHA256: 2d92f4202379d95759c3c0d326e8f88420c7eecb5d2d96801c09182ae98aefb0
+Filename: pool/main/agneax-statusbar_0.9.21-1_amd64.deb
+Size: 216382
+MD5sum: 6a4d729ecb0843a4d32c96bcd490c77c
+SHA1: 8075b570336254e77801daf5abe9ac3c93450219
+SHA256: 1aa753e14d731a3f8f25e7e65fdf81fc08fa4505c6e5055cb37c1555a31599af
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
