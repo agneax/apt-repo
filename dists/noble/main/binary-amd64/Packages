@@ -276,19 +276,19 @@ Description: AgneaX OS Image Viewer
  basic color/contrast/brightness adjustments, and wallpaper integration.
 
 Package: agneax-kit
-Version: 1.1.6-1
+Version: 1.1.7-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <developer@agneax.com>
-Installed-Size: 2039
+Installed-Size: 2055
 Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf5bluezqt6 (>= 5.77.0), libkf5coreaddons5 (>= 4.97.0), libkf5networkmanagerqt6 (>= 5.99.0), libkf5screen-bin (>= 4:5.17.5~), libkf5screen8 (>= 4:5.26.90), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.7.0) | libqt5quick5-gles (>= 5.7.0), libqt5sensors5 (>= 5.6.0), libqt5widgets5t64 (>= 5.1.0), libstdc++6 (>= 5), iw, hostapd, dnsmasq-base, bluez
 Conflicts: libagneax
 Replaces: libagneax
-Provides: agneaxkit, libagneax (= 1.1.6-1), libagneaxkit
-Filename: pool/main/agneax-kit_1.1.6-1_amd64.deb
-Size: 519528
-MD5sum: c5052c230fc450c6fce35124126a4677
-SHA1: 7ddfcd2fa09236d0281768c15bc95f81d9fd33f0
-SHA256: e01a7431882867712eaafe5610e1cc05686f21afa8e3e96491226cd164a36068
+Provides: agneaxkit, libagneax (= 1.1.7-1), libagneaxkit
+Filename: pool/main/agneax-kit_1.1.7-1_amd64.deb
+Size: 522484
+MD5sum: 47385c5fa0b15ec11b6b06bc038137a2
+SHA1: 5cafd36512bbd36cce9897170e896b73529ea5b9
+SHA256: 7f7faebb544eb6adca59d3e8e34febe85faa98db4240a31e4f0588b9d5d3eadd
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
@@ -442,7 +442,7 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.19-1
+Version: 0.9.20-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 803
@@ -450,11 +450,11 @@ Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0),
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.19-1_amd64.deb
-Size: 215916
-MD5sum: aca0462fe865890be85b81363c0cfe84
-SHA1: ba263865b0f195406a33e0bb58edc69c14abcd83
-SHA256: 6aec023a1bb00515336ce9c6c007c4f4d9ce5028c6aa85eeef7728963085d006
+Filename: pool/main/agneax-statusbar_0.9.20-1_amd64.deb
+Size: 216246
+MD5sum: 12d6fa22b9764e3fe3d73cee74297058
+SHA1: 805c2dec89760c6bfa250254da5a785597572e6a
+SHA256: 2d92f4202379d95759c3c0d326e8f88420c7eecb5d2d96801c09182ae98aefb0
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
