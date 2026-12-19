@@ -442,19 +442,19 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.16-1
+Version: 0.9.17-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 786
+Installed-Size: 799
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.16-1_amd64.deb
-Size: 209256
-MD5sum: 19ecefbf87b632f172fdfe820a912f53
-SHA1: cf8e0ea6af21154e2b06e9472a442414dc0a4d72
-SHA256: 564b64afae5625dd72b2d8bd1011f4a77d8e746c29f5e7eb95971c02a8f0c277
+Filename: pool/main/agneax-statusbar_0.9.17-1_amd64.deb
+Size: 213528
+MD5sum: fbc52a4533fd097c200c68d1d131c5e8
+SHA1: 225f62dde906a9df10211199a5e0d89ea9c8dc60
+SHA256: 2b47f26a3229ca79efb26f22a6f5963d51afb3a9ec4e5ed74938dbe590d27487
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
