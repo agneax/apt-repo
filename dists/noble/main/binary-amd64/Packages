@@ -276,19 +276,19 @@ Description: AgneaX OS Image Viewer
  basic color/contrast/brightness adjustments, and wallpaper integration.
 
 Package: agneax-kit
-Version: 1.1.7-1
+Version: 1.1.8-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <developer@agneax.com>
 Installed-Size: 2055
 Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf5bluezqt6 (>= 5.77.0), libkf5coreaddons5 (>= 4.97.0), libkf5networkmanagerqt6 (>= 5.99.0), libkf5screen-bin (>= 4:5.17.5~), libkf5screen8 (>= 4:5.26.90), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.7.0) | libqt5quick5-gles (>= 5.7.0), libqt5sensors5 (>= 5.6.0), libqt5widgets5t64 (>= 5.1.0), libstdc++6 (>= 5), iw, hostapd, dnsmasq-base, bluez
 Conflicts: libagneax
 Replaces: libagneax
-Provides: agneaxkit, libagneax (= 1.1.7-1), libagneaxkit
-Filename: pool/main/agneax-kit_1.1.7-1_amd64.deb
-Size: 522484
-MD5sum: 47385c5fa0b15ec11b6b06bc038137a2
-SHA1: 5cafd36512bbd36cce9897170e896b73529ea5b9
-SHA256: 7f7faebb544eb6adca59d3e8e34febe85faa98db4240a31e4f0588b9d5d3eadd
+Provides: agneaxkit, libagneax (= 1.1.8-1), libagneaxkit
+Filename: pool/main/agneax-kit_1.1.8-1_amd64.deb
+Size: 523572
+MD5sum: 81b2ffa4b3fd3dd8ebbbd259175ea6ed
+SHA1: 122ca8bb81c83f15708cfeaff68b1d1839ae68ad
+SHA256: a1a73b5c5bc297fa76d3eff9abec3a81ea5d323fed0001c823531acdc8c75bfe
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
