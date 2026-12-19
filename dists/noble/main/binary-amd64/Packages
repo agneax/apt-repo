@@ -276,19 +276,19 @@ Description: AgneaX OS Image Viewer
  basic color/contrast/brightness adjustments, and wallpaper integration.
 
 Package: agneax-kit
-Version: 1.1.5-1
+Version: 1.1.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <developer@agneax.com>
-Installed-Size: 2054
+Installed-Size: 2039
 Depends: libc6 (>= 2.34), libcanberra0t64 (>= 0.16), libgcc-s1 (>= 3.3.1), libkf5bluezqt6 (>= 5.77.0), libkf5coreaddons5 (>= 4.97.0), libkf5networkmanagerqt6 (>= 5.99.0), libkf5screen-bin (>= 4:5.17.5~), libkf5screen8 (>= 4:5.26.90), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.7.0) | libqt5quick5-gles (>= 5.7.0), libqt5sensors5 (>= 5.6.0), libqt5widgets5t64 (>= 5.1.0), libstdc++6 (>= 5), iw, hostapd, dnsmasq-base, bluez
 Conflicts: libagneax
 Replaces: libagneax
-Provides: agneaxkit, libagneax (= 1.1.5-1), libagneaxkit
-Filename: pool/main/agneax-kit_1.1.5-1_amd64.deb
-Size: 522578
-MD5sum: ad0fb4b63078501db8fd96a6e3ce57f1
-SHA1: 9d2dd2a7a3eee62487fd82a8bd35caa46152588e
-SHA256: 994f70f4f473ecbe228573086620d5e179d89bcc23403f5c009f8f9e8f55b45e
+Provides: agneaxkit, libagneax (= 1.1.6-1), libagneaxkit
+Filename: pool/main/agneax-kit_1.1.6-1_amd64.deb
+Size: 519528
+MD5sum: c5052c230fc450c6fce35124126a4677
+SHA1: 7ddfcd2fa09236d0281768c15bc95f81d9fd33f0
+SHA256: e01a7431882867712eaafe5610e1cc05686f21afa8e3e96491226cd164a36068
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agneax-kit
@@ -422,7 +422,7 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.11-1
+Version: 0.9.12-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1809
@@ -430,11 +430,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.11-1_amd64.deb
-Size: 531090
-MD5sum: 70abc92f7cf907108083995d4256c74b
-SHA1: f544cb77b9f54efa41cdc9b09b9e32779a43bfa0
-SHA256: 6bacef0c5074d36c8f2c2b05935d11d9fe45b462a813baaccdac8e7b60c49378
+Filename: pool/main/agneax-settings_0.9.12-1_amd64.deb
+Size: 531352
+MD5sum: 4e4b828c9a556bb2265db011329a85dc
+SHA1: e90fa55d74a82473c0c6791ed48548034ed5e634
+SHA256: 2d196822ff5ec904450d823eda84946aac290d55aaa0e841939a47cd6a31dcea
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
@@ -442,19 +442,19 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.18-1
+Version: 0.9.19-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 799
+Installed-Size: 803
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.18-1_amd64.deb
-Size: 213858
-MD5sum: 3da550596fdac4418366e5770fa906ac
-SHA1: e779c77fa55b1995807fd2126190a4d3711ab60b
-SHA256: 6d92f426c6efdcfbc1d2b365716608810abfc45821d29f733abefa2371270292
+Filename: pool/main/agneax-statusbar_0.9.19-1_amd64.deb
+Size: 215916
+MD5sum: aca0462fe865890be85b81363c0cfe84
+SHA1: ba263865b0f195406a33e0bb58edc69c14abcd83
+SHA256: 6aec023a1bb00515336ce9c6c007c4f4d9ce5028c6aa85eeef7728963085d006
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
