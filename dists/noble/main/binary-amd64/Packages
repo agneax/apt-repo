@@ -638,6 +638,22 @@ Description: AgneaX OS UI Toolkit (AgniUI)
  environment, offering high-performance controls, frosted blur effects,
  borderless window management, and native theme synchronization.
 
+Package: raagnix
+Version: 1.2.17
+Architecture: amd64
+Maintainer: iad1tya <hello@raagnix.fun>
+Installed-Size: 26383
+Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, libayatana-appindicator3-1
+Filename: pool/main/raagnix_1.2.17_amd64.deb
+Size: 11259716
+MD5sum: b21e10b98dfc872328a325d4effac9e5
+SHA1: fcfce42095a5867a21db2e09015c13dca140c259
+SHA256: e284a3272885697876f0769cd3fb86231d564e3a8aa5b032141084afa763100b
+Section: utils
+Priority: optional
+Description: A lightweight desktop music player for YouTube Music
+ Raagnix is a desktop application.
+
 Package: text-writer
 Version: 0.9.1-1
 Architecture: amd64
