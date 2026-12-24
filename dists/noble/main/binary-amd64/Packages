@@ -581,15 +581,15 @@ Package: agni-security
 Version: 0.1.0
 Architecture: amd64
 Maintainer: AgneaX OS <support@agneax.org>
-Installed-Size: 8280
+Installed-Size: 8276
 Depends: libc6, libgl1, libx11-6, libxcb1, libxkbcommon0, pkexec | policykit-1, ufw
 Conflicts: agneax-security
 Replaces: agneax-security
 Filename: pool/main/agni-security_0.1.0_amd64.deb
-Size: 2675714
-MD5sum: f071a5a6f3a1420f569b9294a33586da
-SHA1: d7baa41e5773ab1d767b8fb740cfffc66db79759
-SHA256: 28f4c24f8354c1a4df9588cf053bbc32ec415738a4d9fa04eb5b68ef3cfe25c8
+Size: 2677768
+MD5sum: 8f8f85c1b1d6aced6af58cb79708f492
+SHA1: 18a22e3056e6681d1ac859ff34cd85050918a0ad
+SHA256: 6d517d805d699d1f3e2a823322693dc2674c3a1e600c09a5d27805a029bf36d9
 Section: admin
 Priority: optional
 Description: Agni Security — AgneaX OS Security Manager & PC Cleaner
