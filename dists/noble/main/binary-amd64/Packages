@@ -190,19 +190,19 @@ Description: AgneaX OS Desktop Dock
  drag-and-drop pinning, and native Trash integration.
 
 Package: agneax-filemanager
-Version: 0.9.6-1
+Version: 0.9.7-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
-Installed-Size: 1142
+Installed-Size: 1146
 Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.92.0), libkf5kiowidgets5 (>= 5.3.0+git20141101.0339), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
 Conflicts: agneax-filemanager
 Replaces: agneax-filemanager
 Provides: agneax-filemanager
-Filename: pool/main/agneax-filemanager_0.9.6-1_amd64.deb
-Size: 307662
-MD5sum: da7509d6f87b46126d6e3fa80e05100d
-SHA1: eb527abaa8d47e6c883d9431535478720cbe9472
-SHA256: 28063c6a9a3d8f950659c723e3ce6f5b304a54f0eb6b6d3a65f19b6a88601b14
+Filename: pool/main/agneax-filemanager_0.9.7-1_amd64.deb
+Size: 309720
+MD5sum: c4ad7a66e2841cf8eecaa1b7657f94ca
+SHA1: 8b321805653a896fdc8cda20a47a11bd6886d7f4
+SHA256: e2becfdf91d52a8f31a24a7aa88eb3a837805c0deffd9f97a76575a8d93854c8
 Section: utils
 Priority: optional
 Homepage: https://agneax.org
@@ -637,6 +637,25 @@ Description: AgneaX OS UI Toolkit (AgniUI)
  Modern QtQuick/QML UI library and style engine for AgneaX OS desktop
  environment, offering high-performance controls, frosted blur effects,
  borderless window management, and native theme synchronization.
+
+Package: quick-sender
+Version: 1.0.6+7
+Architecture: amd64
+Essential: no
+Maintainer: AgneaX <dev.tien.donam@gmail.com>
+Installed-Size: 30600
+Pre-Depends: libc6 (>= 2.34)
+Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
+Filename: pool/main/quick_sender_app-1.0.6+7-linux.deb
+Size: 24564576
+MD5sum: 38e9f002d60a59894ac6efa1bbd3f83f
+SHA1: 04d87f3ea1c3b40685fbccfcde6eeb55e99de735
+SHA256: 057607fc9f086337505e58d37d6a503b845b7f1d6149415ed3a24a591fd80599
+Section: x11
+Priority: optional
+Homepage: https://quicksender.app/
+Description: An open source cross-platform alternative to AirDrop
+Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
 
 Package: raagnix
 Version: 1.2.18
