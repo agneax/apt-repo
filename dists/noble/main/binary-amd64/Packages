@@ -638,6 +638,25 @@ Description: AgneaX OS UI Toolkit (AgniUI)
  environment, offering high-performance controls, frosted blur effects,
  borderless window management, and native theme synchronization.
 
+Package: inkflare
+Version: 0.23.1
+Architecture: amd64
+Maintainer: AgneaxOS <inkflare@agneaxos.org>
+Installed-Size: 271316
+Depends: libc6 (>= 2.35), libgcc-s1, libxkbcommon0, libvulkan1 | libegl1
+Recommends: cups-client, libwayland-client0, libx11-6, libx11-xcb1, libxcursor1, libxi6, libxrandr2, mesa-vulkan-drivers, xdg-desktop-portal
+Filename: pool/main/inkflare_0.23.1_amd64.deb
+Size: 70311112
+MD5sum: 8a32605e4ad8801cf3b584464f5b4b1c
+SHA1: acae6f17eee194b2c1aa04a2450a2311d917c3f9
+SHA256: 3e081d4d71bf96441396b5e9631089ec76fddf49944f3b2a779a631793a8267a
+Section: graphics
+Priority: optional
+Description: Inkflare · PDF workbench by AgneaxOS
+ Native, local-first PDF workbench: read, comment, fill and sign forms,
+ organize, combine, split, edit, redact, protect, and export PDFs.
+ Includes inkflare-cli, a headless command runner and opt-in MCP server.
+
 Package: quick-sender
 Version: 1.0.6+7
 Architecture: amd64
