@@ -380,19 +380,19 @@ Description: AgneaX Screen Locker
  Screen locker for AgneaX Desktop Environment.
 
 Package: agneax-screenshot
-Version: 0.9.5-1
+Version: 0.9.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 159
-Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, ffmpeg, pulseaudio-utils, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.0.2), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5)
+Installed-Size: 163
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, ffmpeg, pulseaudio-utils, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.8.0) | libqt5gui5-gles (>= 5.8.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5)
 Conflicts: agneax-screenshot
 Replaces: agneax-screenshot (<= 0.8)
 Provides: agneax-screenshot
-Filename: pool/main/agneax-screenshot_0.9.5-1_amd64.deb
-Size: 36284
-MD5sum: 07a3a27e2140f69d43e595cc0d031da2
-SHA1: 2cd9a190951ecb246694af3c614db783c68bbcd5
-SHA256: f4b5bf8fc57d61f7f06e9f674da625bd7c5ce099cb8d1a2bed1095904c33d991
+Filename: pool/main/agneax-screenshot_0.9.6-1_amd64.deb
+Size: 37604
+MD5sum: 71d0d56c662e104c95b5d8ba76d15cec
+SHA1: c82106746e9c8c35b2a190f99bc9bf1133a7aeec
+SHA256: bd60dc75c1dbf741cb45afd643d47dcc32c09e53c4173f22017b2630ae4f8a8f
 Section: utils
 Priority: optional
 Homepage: https://agneax.com
