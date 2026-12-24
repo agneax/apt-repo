@@ -578,18 +578,18 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agni-security
-Version: 0.1.0
+Version: 0.1.1
 Architecture: amd64
 Maintainer: AgneaX OS <support@agneax.org>
-Installed-Size: 8216
+Installed-Size: 8220
 Depends: libc6, libgl1, libx11-6, libxcb1, libxkbcommon0, pkexec | policykit-1, ufw
 Conflicts: agneax-security
 Replaces: agneax-security
-Filename: pool/main/agni-security_0.1.0_amd64.deb
-Size: 2652758
-MD5sum: 25fbba98319cb1ea7e3909baf59c12dc
-SHA1: 1b7845566f9b05a5ba8acd07ccf7c3fed6ace4ba
-SHA256: 5f5255d894420e9086ca146b2922650e4691da156945fba1b8e9dcf039c074f2
+Filename: pool/main/agni-security_0.1.1_amd64.deb
+Size: 2653146
+MD5sum: ea199e6a8509ece88f76e0fc698f13cb
+SHA1: e8b504a4caf45997ffea092f97e4e5f8f9c4e160
+SHA256: b8782c2bdf2c61db652d4afbc54329a12fe2d97f26531e2d69a5c9a5db77e36e
 Section: admin
 Priority: optional
 Description: Agni Security — AgneaX OS Security Manager & PC Cleaner
