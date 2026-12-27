@@ -190,19 +190,19 @@ Description: AgneaX OS Desktop Dock
  drag-and-drop pinning, and native Trash integration.
 
 Package: agneax-filemanager
-Version: 0.9.7-1
+Version: 0.9.8-1
 Architecture: amd64
 Maintainer: AgneaxOS <support@agneax.org>
-Installed-Size: 1146
+Installed-Size: 1150
 Depends: kio, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5configcore5 (>= 4.97.0), libkf5coreaddons5 (>= 4.97.0), libkf5kiocore5 (>= 5.92.0), libkf5kiowidgets5 (>= 5.3.0+git20141101.0339), libkf5solid5 (>= 5.74.0), libkf5windowsystem5 (>= 4.96.0), libkf5xmlgui5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.9.0~beta) | libqt5gui5-gles (>= 5.9.0~beta), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5.2), qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtgraphicaleffects
 Conflicts: agneax-filemanager
 Replaces: agneax-filemanager
 Provides: agneax-filemanager
-Filename: pool/main/agneax-filemanager_0.9.7-1_amd64.deb
-Size: 309720
-MD5sum: c4ad7a66e2841cf8eecaa1b7657f94ca
-SHA1: 8b321805653a896fdc8cda20a47a11bd6886d7f4
-SHA256: e2becfdf91d52a8f31a24a7aa88eb3a837805c0deffd9f97a76575a8d93854c8
+Filename: pool/main/agneax-filemanager_0.9.8-1_amd64.deb
+Size: 311964
+MD5sum: 0b4a5192151142e3558acda8fa966b6c
+SHA1: 613fa870a5bdb6c23cc2cc04bb956ed6831d4324
+SHA256: 091161e1ba108878e2dcaeb1b217c2f2c93203a9f1f8fcc982ac871851274c8c
 Section: utils
 Priority: optional
 Homepage: https://agneax.org
@@ -422,19 +422,19 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.12-1
+Version: 0.9.13-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1809
+Installed-Size: 1825
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.12-1_amd64.deb
-Size: 531352
-MD5sum: 4e4b828c9a556bb2265db011329a85dc
-SHA1: e90fa55d74a82473c0c6791ed48548034ed5e634
-SHA256: 2d196822ff5ec904450d823eda84946aac290d55aaa0e841939a47cd6a31dcea
+Filename: pool/main/agneax-settings_0.9.13-1_amd64.deb
+Size: 536134
+MD5sum: 7f39af1e81f2f38f691d99175c23ef02
+SHA1: 57376791d767b4d27baf270411335b59017742fd
+SHA256: 1887ce6bc4610012a55695d7a35f5084ebd70939354d0854669b10c110704f5b
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
@@ -576,6 +576,23 @@ Priority: optional
 Homepage: https://agneax.com
 Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
+
+Package: agneax-widgets
+Version: 1.0.0-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.com>
+Installed-Size: 142
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
+Filename: pool/main/agneax-widgets_1.0.0-1_amd64.deb
+Size: 45826
+MD5sum: bd4842809fb7b6c2e99cb13fd81667d7
+SHA1: d743b54eac4f2d3b1b632057cc2dbb7f717fcdae
+SHA256: f2698da2339090fc5ce122f7fa88c2c4d982eae17faff9a3a935a6ce1d5a4766
+Section: utils
+Priority: optional
+Description: AgneaX OS Floating Desktop Widgets
+ Floating glassmorphic desktop widgets for AgneaX OS including Clock & Weather,
+ System Monitor, Now Playing media controls, and Quick Notes & To-Do.
 
 Package: agni-security
 Version: 0.1.1
