@@ -562,15 +562,15 @@ Description: Video Player
  An open source modern video player built with Qt/QML and libmpv.
 
 Package: agneax-wallpapers
-Version: 0.6.1-1
+Version: 0.6.2-1
 Architecture: all
 Maintainer: AgneaX <support@agneax.com>
-Installed-Size: 19214
-Filename: pool/main/agneax-wallpapers_0.6.1-1_all.deb
-Size: 19222708
-MD5sum: b0591aaf6f6f66cba5eed724f6cbb57a
-SHA1: e623595ef55c360af4c9ed81f7e889b7505a4a5e
-SHA256: 0982f993d234895b69efd4e6ce432e9ec9636c3a3fca05c6513bd62350ec8c5a
+Installed-Size: 18683
+Filename: pool/main/agneax-wallpapers_0.6.2-1_all.deb
+Size: 18676792
+MD5sum: c5912cd40c93b77cf8e96662adbd6261
+SHA1: 09c387651c6aa2f0c0f148e92154118ad6549111
+SHA256: 1e7e6287799dce6b48e5b529ad4a3cef19e7d8fd6df12589de7106bc684bfbbc
 Section: graphics
 Priority: optional
 Homepage: https://agneax.com
