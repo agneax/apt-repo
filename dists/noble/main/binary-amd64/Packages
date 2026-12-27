@@ -634,7 +634,7 @@ Description: Agni Store - App Store & Package Manager
  updates, and removal in a clean Dark & Light Avalonia UI.
 
 Package: agniui
-Version: 1.0.4-1
+Version: 1.0.5-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 914
@@ -642,11 +642,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, libc6 (>= 2.14), lib
 Conflicts: agniui
 Replaces: agniui, libagniui-dev, libagniui0, qml-module-agniui
 Provides: agniui, libagniui-dev, libagniui0, qml-module-agniui
-Filename: pool/main/agniui_1.0.4-1_amd64.deb
-Size: 123512
-MD5sum: e0a3df48019c1da258d480a05a50a25b
-SHA1: ea3573fa73b006c56b9cd9a890a1fdd5f451f0f1
-SHA256: 5eae404bd825a515cd35ae3e05b1d0296419e53ba3d046ae7d43fb4fed0c7c2a
+Filename: pool/main/agniui_1.0.5-1_amd64.deb
+Size: 123372
+MD5sum: 2363ca0f23f0d705118984db0c2db788
+SHA1: 563a2b84ba5a391baba4abb7a3c951b09a54f4b1
+SHA256: 8c579373bf34bce7ea147003a80a635b74f79a28a745cef399e4138a6c3f9a17
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/agniui
