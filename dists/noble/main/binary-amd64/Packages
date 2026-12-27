@@ -463,16 +463,16 @@ Description: AgneaX OS Statusbar
  Compatible with Debian 11 (Bullseye) and Ubuntu 24.04 (Noble).
 
 Package: agneax-taskmanager
-Version: 1.0.15-1
+Version: 1.0.16-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 239
 Depends: agniui, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qtquick-window2, qml-module-qtgraphicaleffects, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.3.0) | libqt5gui5-gles (>= 5.3.0), libqt5network5t64 (>= 5.0.2), libqt5qml5 (>= 5.1.0), libstdc++6 (>= 5)
-Filename: pool/main/agneax-taskmanager_1.0.15-1_amd64.deb
-Size: 71122
-MD5sum: 730dcb67e561c3d486fdfc8f04ea73c7
-SHA1: 1b1c961f3bc336e7c3ce85aa8fc1fce086a0e736
-SHA256: 8a9f1f34812377a77cc3c7136a25951fd218d5fba02303e538837339755d71fe
+Filename: pool/main/agneax-taskmanager_1.0.16-1_amd64.deb
+Size: 71194
+MD5sum: 5748625cec6da3643a5366911ed84a8a
+SHA1: 7c3dde89cdea4e515422c2db7e608a238cc0afd0
+SHA256: 0678af4a245f860d3f1d10154057bd0256b0144fa83ca1195f39dce3a6f7f93d
 Section: utils
 Priority: optional
 Homepage: https://github.com/agneax/task-manager
