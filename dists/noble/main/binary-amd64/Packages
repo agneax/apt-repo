@@ -82,19 +82,19 @@ Description: AgneaX OS Camera Application
  Allows taking photos, recording HD video, zoom, exposure, filters, and audio level monitoring.
 
 Package: agneax-core
-Version: 1.0.12-1
+Version: 1.0.13-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 1577
+Installed-Size: 1580
 Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.12-1)
-Filename: pool/main/agneax-core_1.0.12-1_amd64.deb
-Size: 377118
-MD5sum: 0cc1ff329b8669be5257a127d1bcc0d6
-SHA1: 30957c0d620d8e8560932de3e62e1d8087979c1e
-SHA256: 8fe7b07ff690d034f3498e1a8911f97bb38afbe7ac453234ee37e2d57492fcd0
+Provides: agneax-core (= 1.0.13-1)
+Filename: pool/main/agneax-core_1.0.13-1_amd64.deb
+Size: 377492
+MD5sum: 36df17fe7071aa5797f4e60a693ec5ce
+SHA1: cb75d1da7d709fac13fa68869cc9a5730d74e4a2
+SHA256: 607aa2ed8fb6727378a91c8d8866f592ca6de400e62ee3ad20b5082a2c2b5360
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
@@ -318,19 +318,19 @@ Description: AgneaX OS KWin Plugins
  Window management scripts, effects, and tabbox thumbnail components for AgneaX OS.
 
 Package: agneax-launcher
-Version: 1.0.7-1
+Version: 1.0.10-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 299
+Installed-Size: 296
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 4.1.1)
 Conflicts: agneax-launcher
 Replaces: agneax-launcher
 Provides: agneax-launcher
-Filename: pool/main/agneax-launcher_1.0.7-1_amd64.deb
-Size: 84508
-MD5sum: e93c266f86836f8d95757801b1d3d031
-SHA1: 85eb3cc8d6de00543ab8e053edf847c6e5de0446
-SHA256: 92ca4627fd40b1608a007c26bacde71a89782c37d85f77a09d079f3a5094bf32
+Filename: pool/main/agneax-launcher_1.0.10-1_amd64.deb
+Size: 86128
+MD5sum: 551c1f4e367d9811b79086817b63b415
+SHA1: 74760a5b55ef304da37ec8539f2f90ddadf9e272
+SHA256: 7d941a3cfe731cff3dd298f784a723bca9909f1d9e74a4a0061d448c3f13eb97
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/launcher
@@ -442,19 +442,19 @@ Description: AgneaxOS System Settings
  Modern, beautiful system settings application for AgneaxOS desktop.
 
 Package: agneax-statusbar
-Version: 0.9.22-1
+Version: 0.9.23-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 803
+Installed-Size: 815
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 5.35.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.11.0~rc1) | libqt5gui5-gles (>= 5.11.0~rc1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 13.1), libxcb1, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes
 Conflicts: agneax-statusbar
 Replaces: agneax-statusbar
 Provides: agneax-statusbar
-Filename: pool/main/agneax-statusbar_0.9.22-1_amd64.deb
-Size: 216900
-MD5sum: 43f3fb19e32fac64f90aba1ff36be751
-SHA1: d80fac8fbb6f1edf2cce0c68f009d550190b3c18
-SHA256: 010002bef36974849ca7845c67add5327e76064f159f27b7ece13243c407a302
+Filename: pool/main/agneax-statusbar_0.9.23-1_amd64.deb
+Size: 221534
+MD5sum: f5583078ffb4609cf6f3a465d309f00c
+SHA1: 2b0333a833a90c2c2a8967c3e9cadc1035b16d91
+SHA256: 091620bc6e4c63abcfc6b0f0da9fd647d665407b159ec864881f20f857dd93f7
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/statusbar
