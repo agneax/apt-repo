@@ -422,7 +422,7 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.15-1
+Version: 0.9.16-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1825
@@ -430,11 +430,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-settings
 Replaces: agneax-settings
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.15-1_amd64.deb
-Size: 537368
-MD5sum: 1e576c98ab9c70811a75160bfaeeb70d
-SHA1: be935cf92a6341f254b2ba0c8b3542930743338d
-SHA256: 10aaf8bdd6ecfef4b8530e95b247236bb8d4f8698980e84e1bb7bd51442018a5
+Filename: pool/main/agneax-settings_0.9.16-1_amd64.deb
+Size: 537438
+MD5sum: eaed1b854e2ef87065165c5afe972ca1
+SHA1: 59ecae350361668bdb9b3f3fd686e8ebf59ef30a
+SHA256: a3837d208dbef5d866b1e1e9691ba97c3329df69f86a4a1a8308384c8ccf5ff0
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
@@ -578,16 +578,16 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agneax-widgets
-Version: 1.0.5-1
+Version: 1.0.6-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 177
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
-Filename: pool/main/agneax-widgets_1.0.5-1_amd64.deb
-Size: 51852
-MD5sum: de7df06d13097bc178e82f24100a978d
-SHA1: c6c9b6dffc9bcfe5f679062f70c3c13f55bed45a
-SHA256: 1e40b4adc43695b6ecd709587a94a1f552c05d314e720791434ea232a84e91c0
+Filename: pool/main/agneax-widgets_1.0.6-1_amd64.deb
+Size: 51842
+MD5sum: d141ae6b076d9581effaca84cd045e2f
+SHA1: 5ac37057474607b7f092e94daa955c5b8715069e
+SHA256: 59be9a55c6a361c4cc54e2ad0ed1c4a6a1dac910b419ce03f6ddd2a6ae692846
 Section: utils
 Priority: optional
 Description: AgneaX OS Floating Desktop Widgets
