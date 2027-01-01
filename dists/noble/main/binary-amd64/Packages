@@ -360,19 +360,19 @@ Description: AgneaX OS Qt Plugins
  Qt platform theme, styles, and window integration plugins for AgneaX OS.
 
 Package: agneax-screenlocker
-Version: 0.7.0-1
+Version: 0.7.1-1
 Architecture: amd64
 Maintainer: AgneaX <support@agneax.com>
-Installed-Size: 181
-Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, python3, python3-numpy, python3-opencv, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpam0g (>= 0.99.7.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6
+Installed-Size: 182
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, python3, python3-numpy, python3-opencv, opencv-data, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpam0g (>= 0.99.7.1), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.6.0~beta) | libqt5gui5-gles (>= 5.6.0~beta), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6
 Conflicts: agneax-screenlocker
 Replaces: agneax-screenlocker
 Provides: agneax-screenlocker
-Filename: pool/main/agneax-screenlocker_0.7.0-1_amd64.deb
-Size: 48630
-MD5sum: f2a7c37ec0ec64ff6a50cbdaf1368ac8
-SHA1: ce39a55312d9edf206ce6ca6ba6c6be8247cbbbc
-SHA256: d5134c90a90fcddb31e434cc9c2e8ce0b7cf196202ca01505888deb6bfc494db
+Filename: pool/main/agneax-screenlocker_0.7.1-1_amd64.deb
+Size: 48830
+MD5sum: 2e9cc0ad8a50869016b1db92328b030a
+SHA1: 1c6f299d2e4127ec0397ba84c96c75dd0d425907
+SHA256: 1d972263d4d119fabe819e4b8046894798486dab87e29a42fc10bbbe560e6e9b
 Section: x11
 Priority: optional
 Homepage: https://agneax.com
@@ -422,19 +422,19 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.19-1
+Version: 0.9.20-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1843
-Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, python3-opencv, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, python3-opencv, opencv-data, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings, pulseaudio-module-bluetooth
 Replaces: agneax-settings, pulseaudio-module-bluetooth
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.19-1_amd64.deb
-Size: 542034
-MD5sum: 3bb54ebe5a46f5191accdf2b9fa51f85
-SHA1: 29854ddcc2cf6a26ae1a344ab94379a1d6f9f440
-SHA256: ad190c3a9d8bdeb968506a1561f395d7fc45c0fedd23681291f8047d2c021709
+Filename: pool/main/agneax-settings_0.9.20-1_amd64.deb
+Size: 542200
+MD5sum: 940087a873a732b267c55c6c5e36966c
+SHA1: 0f2bafaedec1b60160e0bb9e2c0ebd3d2d1bc4f1
+SHA256: 04e6c5723c27c750ef7b262f54f6accdf033ffaf6ec7b7203b97821f46262fb8
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
