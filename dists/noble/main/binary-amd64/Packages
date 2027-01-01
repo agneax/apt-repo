@@ -360,7 +360,7 @@ Description: AgneaX OS Qt Plugins
  Qt platform theme, styles, and window integration plugins for AgneaX OS.
 
 Package: agneax-screenlocker
-Version: 0.7.2-1
+Version: 0.7.3-1
 Architecture: amd64
 Maintainer: AgneaX <support@agneax.com>
 Installed-Size: 184
@@ -368,11 +368,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-screenlocker
 Replaces: agneax-screenlocker
 Provides: agneax-screenlocker
-Filename: pool/main/agneax-screenlocker_0.7.2-1_amd64.deb
-Size: 50910
-MD5sum: a976c8b1354f3efe635125d0e8860964
-SHA1: adbcb28ef6dd07db3e57909daf4a9ea8c7efb5d8
-SHA256: de3293cc0b5f6afef9228ea8afef30582a61d14ebd4fa6910e6e816d98965290
+Filename: pool/main/agneax-screenlocker_0.7.3-1_amd64.deb
+Size: 51442
+MD5sum: f258afaffb2a8d04fe9e937637c834e9
+SHA1: ffebe6ed7d370ddf4fb9bbf0b271bab59428df7f
+SHA256: c426e6260c183e104fc03521069de486fd60a6795e2d4ea0d17cf6ce9753e2b3
 Section: x11
 Priority: optional
 Homepage: https://agneax.com
