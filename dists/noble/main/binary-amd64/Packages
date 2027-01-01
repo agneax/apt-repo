@@ -578,16 +578,16 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agneax-widgets
-Version: 1.0.11-1
+Version: 1.0.13-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 182
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
-Filename: pool/main/agneax-widgets_1.0.11-1_amd64.deb
-Size: 52538
-MD5sum: 739f05bf61cfa6aad2363b914032f604
-SHA1: 7c00225569a1ed8fe445b83382d96632a0edf0d0
-SHA256: f36f5f576b5b47464c3dd68749467a68ca5dfc06a282dba8122d0435f02370b6
+Installed-Size: 186
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.1.0) | libqt5quick5-gles (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
+Filename: pool/main/agneax-widgets_1.0.13-1_amd64.deb
+Size: 52812
+MD5sum: 894d49ee965e687d90bc73b85354ad37
+SHA1: ba097b86056ac5d19b1e0ddf66bea514ab33a944
+SHA256: efed2958a57e706962a54461f6d828c2a7bc4fad167ffe6b8d8a0d02ad5e7882
 Section: utils
 Priority: optional
 Description: AgneaX OS Floating Desktop Widgets
