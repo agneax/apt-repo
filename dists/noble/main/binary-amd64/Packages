@@ -82,19 +82,19 @@ Description: AgneaX OS Camera Application
  Allows taking photos, recording HD video, zoom, exposure, filters, and audio level monitoring.
 
 Package: agneax-core
-Version: 1.0.15-1
+Version: 1.0.16-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 1584
 Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.15-1)
-Filename: pool/main/agneax-core_1.0.15-1_amd64.deb
-Size: 380824
-MD5sum: a4a8656c728986d95de55b7db2060ed3
-SHA1: f4f8c11ceff1a55c33907df0b1777888e765f36d
-SHA256: aafe628c6c194905c7cbd4b9a11a3f8ba6f68ff37c7cc6a50a4d7f9cdcf55fd3
+Provides: agneax-core (= 1.0.16-1)
+Filename: pool/main/agneax-core_1.0.16-1_amd64.deb
+Size: 381832
+MD5sum: 1b3825f3f8a279d2825a128a905a4e97
+SHA1: 06d1ed5bced3fc95c4ef93a41ff797bac2046e50
+SHA256: 29eb14348d575dfbda3fe0a99995b9e762ec40251d50f624431259db56c51de8
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
@@ -422,19 +422,19 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.23-1
+Version: 0.9.24-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 1875
-Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, agneax-liquid-time, python3-opencv, opencv-data, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, screen-saver | agneax-liquid-time, python3-opencv, opencv-data, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings, pulseaudio-module-bluetooth
 Replaces: agneax-settings, pulseaudio-module-bluetooth
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.23-1_amd64.deb
-Size: 551926
-MD5sum: 5dbf8ce9cee9920b6fd58b1f8601112d
-SHA1: c8d46ee450a2463502d4ee03df002579e4cb2d80
-SHA256: 3fa1e093c41d4e8e095bc2d787925426d43acab59043f44ccc5826edd998387d
+Filename: pool/main/agneax-settings_0.9.24-1_amd64.deb
+Size: 551976
+MD5sum: ca0b72cd321be02acf036bcbdd83ec75
+SHA1: 3f64f8c5a90a4cc00e38fb97b01eaf386a8a30e5
+SHA256: 1ded7445712f007b5dbf9ad0c76ac42f1bd8343628ec170c2cf8614e4396f56b
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
