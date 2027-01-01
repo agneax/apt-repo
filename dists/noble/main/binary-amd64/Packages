@@ -339,21 +339,6 @@ Description: AgneaX OS Full-screen Application Launcher
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
 
-Package: agneax-liquid-time
-Version: 0.1.0-1
-Architecture: amd64
-Maintainer: AgneaX OS Team <support@agneax.com>
-Depends: libc6, libgcc-s1, libstdc++6, libx11-6, libvulkan1 | libgl1
-Filename: pool/main/agneax-liquid-time_0.1.0-1_amd64.deb
-Size: 3067040
-MD5sum: 95d92a9f80f259cf8772859708b8c715
-SHA1: 61a82e5943f2aeed1e68c92f918beaaedeb71f00
-SHA256: da3c1d011b7f85f68b5ee869f6c064e1fc3f553eab2899bd00fc64698975b366
-Section: x11
-Priority: optional
-Description: Liquid Time GPU Particle Clock Screen Saver
- A calm, minimal GPU-accelerated particle clock screen saver for AgneaX OS.
-
 Package: agneax-qt-plugins
 Version: 0.6.1-1
 Architecture: amd64
@@ -723,6 +708,24 @@ Section: utils
 Priority: optional
 Description: A lightweight desktop music player for YouTube Music
  Raagnix is a desktop application.
+
+Package: screen-saver
+Version: 0.1.2-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.com>
+Depends: libc6, libgcc-s1, libstdc++6, libx11-6, libvulkan1 | libgl1
+Conflicts: agneax-liquid-time
+Replaces: agneax-liquid-time
+Provides: agneax-liquid-time
+Filename: pool/main/screen-saver.deb
+Size: 3068540
+MD5sum: fe80e2d3126d9118efff59ead565b996
+SHA1: 4a8d785899430bc5c9d360a0a42863a8d27d1339
+SHA256: c880c8b6facc6c2546f7a927ab3974de31469388ceb77c8b3d2ecb1c8d0b6aee
+Section: x11
+Priority: optional
+Description: Liquid Time GPU Particle Clock Screen Saver
+ A calm, minimal GPU-accelerated particle clock screen saver for AgneaX OS.
 
 Package: text-writer
 Version: 0.9.1-1
