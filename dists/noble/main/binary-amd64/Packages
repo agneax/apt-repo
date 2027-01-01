@@ -422,19 +422,19 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.17-1
+Version: 0.9.18-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1825
+Installed-Size: 1826
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
-Conflicts: agneax-settings
-Replaces: agneax-settings
+Conflicts: agneax-settings, pulseaudio-module-bluetooth
+Replaces: agneax-settings, pulseaudio-module-bluetooth
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.17-1_amd64.deb
-Size: 537808
-MD5sum: 39014b35d8d717ed2dfc14af52f6f005
-SHA1: 57836de9bbf5162bcaeea5e9de31ea9dc1dc24ed
-SHA256: 45772779aea55a45b2ac8bf654549da6c1f5d6493458676b29cd179357430147
+Filename: pool/main/agneax-settings_0.9.18-1_amd64.deb
+Size: 537792
+MD5sum: 5d7ac14e40323e4f45bc1c1a6e34b43f
+SHA1: 8d19636ed7dfdb53faad76a17fd85d7523a4dd22
+SHA256: 51292c5345d52ab339797b7974de1a778145495189c20bf09c17d88ca1b73c7e
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
