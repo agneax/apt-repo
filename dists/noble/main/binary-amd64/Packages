@@ -578,16 +578,16 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agneax-widgets
-Version: 1.0.9-1
+Version: 1.0.10-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 182
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
-Filename: pool/main/agneax-widgets_1.0.9-1_amd64.deb
-Size: 52246
-MD5sum: debdb386f074087a46a723dcc3f13d0e
-SHA1: 51c1e1431a102475c905fdb7a63b5b72928f6d0d
-SHA256: d06fe2f16d4b39c968a3034d7458e74f0f861eb92c3f0d94d1e3ba579d55bff0
+Filename: pool/main/agneax-widgets_1.0.10-1_amd64.deb
+Size: 52290
+MD5sum: 0212eb80761dc8986679f65a50d714b9
+SHA1: 90c9367faf403536363f01eece2bad4a119c1d99
+SHA256: 8e7bfab54b8e83dcf9106aca18991119b17fda8ebb669c6349fbab371cf3c258
 Section: utils
 Priority: optional
 Description: AgneaX OS Floating Desktop Widgets
