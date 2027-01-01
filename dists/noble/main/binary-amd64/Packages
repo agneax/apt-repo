@@ -298,19 +298,19 @@ Description: AgneaX OS System Library and Hardware Kit (AgneaxKit)
  NetworkManagement, Screen, System, and MPRIS).
 
 Package: agneax-kwin-plugins
-Version: 0.8.3-1
+Version: 0.8.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
-Installed-Size: 131
+Installed-Size: 129
 Depends: qml-module-qtquick-controls2, qml-module-qtquick2, libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.99.0), libkwineffects14 (>= 4:5.26.80), libkwinglutils14 (>= 4:5.25.90), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libstdc++6 (>= 5)
 Conflicts: agneax-kwin-plugins
 Replaces: agneax-kwin-plugins
-Provides: agneax-kwin-plugins (= 0.8.3-1)
-Filename: pool/main/agneax-kwin-plugins_0.8.3-1_amd64.deb
-Size: 24156
-MD5sum: e6353f146dab475d314fdb9574be1fe5
-SHA1: a6e0ff8b224e64c1133f524504e159d6d0c1d52b
-SHA256: 8c40769bc4f249b49bf3844749146631ed0cb63aade4e7594871b8fb9e3eec9b
+Provides: agneax-kwin-plugins (= 0.8.4-1)
+Filename: pool/main/agneax-kwin-plugins_0.8.4-1_amd64.deb
+Size: 23878
+MD5sum: 89f4debe9e3a8556cd86d967e105cfde
+SHA1: 18da74e276bc1efbab0b0f894d42ccc33e0afa9c
+SHA256: 6078299db385337a0ebc718e323f2afc01cba4f32871e4e96861e2e182547fa8
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/kwin-plugins
@@ -578,16 +578,16 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agneax-widgets
-Version: 1.0.8-1
+Version: 1.0.9-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 182
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
-Filename: pool/main/agneax-widgets_1.0.8-1_amd64.deb
-Size: 52206
-MD5sum: 78c6b10127b65b4ca788de09dab58fc5
-SHA1: 0cb30e072280b561e4984e468db10195aa7a099d
-SHA256: 7cf8f3a400fce9c3a9a80bcf5d2ed7079194484b5b1a3b2beda8a706aebad595
+Filename: pool/main/agneax-widgets_1.0.9-1_amd64.deb
+Size: 52246
+MD5sum: debdb386f074087a46a723dcc3f13d0e
+SHA1: 51c1e1431a102475c905fdb7a63b5b72928f6d0d
+SHA256: d06fe2f16d4b39c968a3034d7458e74f0f861eb92c3f0d94d1e3ba579d55bff0
 Section: utils
 Priority: optional
 Description: AgneaX OS Floating Desktop Widgets
