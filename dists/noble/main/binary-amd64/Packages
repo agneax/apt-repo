@@ -82,19 +82,19 @@ Description: AgneaX OS Camera Application
  Allows taking photos, recording HD video, zoom, exposure, filters, and audio level monitoring.
 
 Package: agneax-core
-Version: 1.0.13-1
+Version: 1.0.14-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 1580
 Depends: accountsservice, gnome-keyring, libsecret-1-0, agneax-screenlocker, qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, appmenu-gtk2-module, appmenu-gtk3-module, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libkf5coreaddons5 (>= 4.97.0), libkf5idletime5 (>= 4.96.0), libkf5windowsystem5 (>= 5.25.0), libpolkit-qt5-1-1 (>= 0.112.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.10.0) | libqt5gui5-gles (>= 5.10.0), libqt5qml5 (>= 5.1.0), libqt5quick5 (>= 5.15.1) | libqt5quick5-gles (>= 5.15.1), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5), libx11-6 (>= 2:1.2.99.901), libx11-xcb1 (>= 2:1.8.7), libxcb-composite0, libxcb-damage0, libxcb-dpms0, libxcb-image0 (>= 0.2), libxcb-record0, libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb1 (>= 1.6), libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxtst6
 Conflicts: agneax-core
 Replaces: agneax-core
-Provides: agneax-core (= 1.0.13-1)
-Filename: pool/main/agneax-core_1.0.13-1_amd64.deb
-Size: 377492
-MD5sum: 36df17fe7071aa5797f4e60a693ec5ce
-SHA1: cb75d1da7d709fac13fa68869cc9a5730d74e4a2
-SHA256: 607aa2ed8fb6727378a91c8d8866f592ca6de400e62ee3ad20b5082a2c2b5360
+Provides: agneax-core (= 1.0.14-1)
+Filename: pool/main/agneax-core_1.0.14-1_amd64.deb
+Size: 379304
+MD5sum: 09e7bdbd4a506d4b91792dcbfe79a9e9
+SHA1: 90a36cbe881f9b61861a7f1abb42e096bd00560c
+SHA256: 46dc0c755ab0a2549adc8b24482f0248e95db43742b9b041e3048af75c02d45b
 Section: devel
 Priority: optional
 Homepage: https://github.com/agneax/core
