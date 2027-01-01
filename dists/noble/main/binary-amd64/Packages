@@ -168,7 +168,7 @@ Description: Package Installer for AgneaX OS
  dependency resolution, and transaction tracking with real-time status reporting.
 
 Package: agneax-dock
-Version: 1.0.3-1
+Version: 1.0.4-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.org>
 Installed-Size: 291
@@ -176,11 +176,11 @@ Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-l
 Conflicts: agneax-dock
 Replaces: agneax-dock
 Provides: agneax-dock
-Filename: pool/main/agneax-dock_1.0.3-1_amd64.deb
-Size: 82838
-MD5sum: adeea83fc6540427a406f0611a6da38c
-SHA1: f59d7660c8a8f76b77c8b1cad6a6ad223953d0dd
-SHA256: 1bd6628ce428c1d4a8dda703890b7db0e6680f5d998484b3c0ba07a92027da52
+Filename: pool/main/agneax-dock_1.0.4-1_amd64.deb
+Size: 83224
+MD5sum: 65818ea8d65bfc96825dc9ae47708a18
+SHA1: 96c683a05208c0445840a3ba3dc1cf72f471d2d9
+SHA256: 4e0e8038df43a5021e8e11dd968cc79e295d9ee0661ea1d7930b94330d0ccbb4
 Section: x11
 Priority: optional
 Homepage: https://github.com/agneax/dock
@@ -578,16 +578,16 @@ Description: AgneaX Wallpapers
  Official system wallpapers for AgneaX OS and desktop environment.
 
 Package: agneax-widgets
-Version: 1.0.6-1
+Version: 1.0.7-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
 Installed-Size: 177
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libkf5windowsystem5 (>= 4.96.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.2.0) | libqt5gui5-gles (>= 5.2.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.0.2), libqt5quick5 (>= 5.0.2) | libqt5quick5-gles (>= 5.0.2), libqt5widgets5t64 (>= 5.0.2), libstdc++6 (>= 5), agneax-agniui | agniui, qml-module-qtquick2, qml-module-qtquick-controls2, qml-module-qtquick-layouts, qml-module-qtquick-window2
-Filename: pool/main/agneax-widgets_1.0.6-1_amd64.deb
-Size: 51842
-MD5sum: d141ae6b076d9581effaca84cd045e2f
-SHA1: 5ac37057474607b7f092e94daa955c5b8715069e
-SHA256: 59be9a55c6a361c4cc54e2ad0ed1c4a6a1dac910b419ce03f6ddd2a6ae692846
+Filename: pool/main/agneax-widgets_1.0.7-1_amd64.deb
+Size: 51832
+MD5sum: 8c3917c41ad7d0d5d146aed4aed11c71
+SHA1: 4ded6d1e6e6fb4c9030e8e831c595a6127c238b1
+SHA256: 5432814ba5f2a5268cd49460dbc17736fb3f411fab728f270ca0e570cd99d000
 Section: utils
 Priority: optional
 Description: AgneaX OS Floating Desktop Widgets
