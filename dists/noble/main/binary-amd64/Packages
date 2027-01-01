@@ -339,6 +339,21 @@ Description: AgneaX OS Full-screen Application Launcher
  Features instant full-text app search, categorized and paged application views,
  drag-and-drop dock pinning, and dynamic blur integration.
 
+Package: agneax-liquid-time
+Version: 0.1.0-1
+Architecture: amd64
+Maintainer: AgneaX OS Team <support@agneax.com>
+Depends: libc6, libgcc-s1, libstdc++6, libx11-6, libvulkan1 | libgl1
+Filename: pool/main/agneax-liquid-time_0.1.0-1_amd64.deb
+Size: 3067040
+MD5sum: 95d92a9f80f259cf8772859708b8c715
+SHA1: 61a82e5943f2aeed1e68c92f918beaaedeb71f00
+SHA256: da3c1d011b7f85f68b5ee869f6c064e1fc3f553eab2899bd00fc64698975b366
+Section: x11
+Priority: optional
+Description: Liquid Time GPU Particle Clock Screen Saver
+ A calm, minimal GPU-accelerated particle clock screen saver for AgneaX OS.
+
 Package: agneax-qt-plugins
 Version: 0.6.1-1
 Architecture: amd64
@@ -422,19 +437,19 @@ Description: AgneaX OS SDDM Theme
  AgneaX OS using Qt Quick / QML and SDDM.
 
 Package: agneax-settings
-Version: 0.9.22-1
+Version: 0.9.23-1
 Architecture: amd64
 Maintainer: AgneaX OS Team <support@agneax.com>
-Installed-Size: 1863
-Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, python3-opencv, opencv-data, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
+Installed-Size: 1875
+Depends: qml-module-qtquick-controls2, qml-module-qtquick2, qml-module-qtquick-layouts, qml-module-qt-labs-platform, qml-module-qt-labs-settings, qml-module-qtqml, qml-module-qtquick-window2, qml-module-qtquick-shapes, qml-module-qtquick-dialogs, qml-module-qtquick-particles2, kscreen, libspa-0.2-bluetooth, agneax-screenlocker, agneax-liquid-time, python3-opencv, opencv-data, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu74 (>= 74.1-1~), libkf5configcore5 (>= 4.97.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.7.0) | libqt5gui5-gles (>= 5.7.0), libqt5network5t64 (>= 5.15.1), libqt5qml5 (>= 5.1.0), libqt5widgets5t64 (>= 5.0.2), libqt5x11extras5 (>= 5.6.0), libstdc++6 (>= 5.2), libx11-6, libxcursor1 (>> 1.1.2), libxfixes3
 Conflicts: agneax-settings, pulseaudio-module-bluetooth
 Replaces: agneax-settings, pulseaudio-module-bluetooth
 Provides: agneax-settings
-Filename: pool/main/agneax-settings_0.9.22-1_amd64.deb
-Size: 549660
-MD5sum: 36bb15f123cf6e786903f1b3ef554666
-SHA1: 354b7233ddea3cebbaa92d2b3f554510c2d42e17
-SHA256: 8a851a767c4bb4af04ae2893357a2b97cfbd2ddf506cc309210316411f2f21bc
+Filename: pool/main/agneax-settings_0.9.23-1_amd64.deb
+Size: 551926
+MD5sum: 5dbf8ce9cee9920b6fd58b1f8601112d
+SHA1: c8d46ee450a2463502d4ee03df002579e4cb2d80
+SHA256: 3fa1e093c41d4e8e095bc2d787925426d43acab59043f44ccc5826edd998387d
 Section: devel
 Priority: optional
 Homepage: https://agneax.com
