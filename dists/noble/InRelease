@@ -5,38 +5,38 @@ Origin: AgneaX OS
 Label: AgneaX
 Suite: noble
 Codename: noble
-Date: Fri, 01 Jan 2027 07:28:25 GMT
+Date: Fri, 01 Jan 2027 07:40:10 GMT
 Architectures: amd64 all
 Components: main
 Description: AgneaX OS Official APT Repository
 MD5Sum:
  0dfbe8b38a9c2d2564f7225956270459             3830 main/binary-all/Packages
  acc15aa02d92b6dbc28e1dcbc67bb7af             1504 main/binary-all/Packages.gz
- 945d93313a58fefe086dacb8bf5ca333            38999 main/binary-amd64/Packages
- 9ba49ac0d26f237f27535cafdfbfe5e4            10496 main/binary-amd64/Packages.gz
+ b8fb67642e76b5946c7d76d0042d940b            38999 main/binary-amd64/Packages
+ 3ce12671e23145b10e76ad319f502b07            10499 main/binary-amd64/Packages.gz
 SHA1:
  8be004c6d9d7677aa930fe074b8e1c64a0895c93             3830 main/binary-all/Packages
  679efeb402c2f75e24533bd6d8f4b4c4171929f0             1504 main/binary-all/Packages.gz
- 50d2306fabffa8c038d8e1e48a686bc21dbb9d76            38999 main/binary-amd64/Packages
- 1e1fc91a0646e27e18ce19dfe14640c1954c44b3            10496 main/binary-amd64/Packages.gz
+ ccb4f8bd2575aad61ef1046d9e896d8401b2f6bb            38999 main/binary-amd64/Packages
+ b11ff09f2c21f75c8aa2af47dbaec4d7bd68070e            10499 main/binary-amd64/Packages.gz
 SHA256:
  452f13037336d43b6e643ec7cf2edd3532771aaa762f16b1e2e2621c39527f08             3830 main/binary-all/Packages
  45564711c0395ebe83882706f2cc6abfe3381730e17449da77645a3014b234a9             1504 main/binary-all/Packages.gz
- 786e8971555c0dd1856466d4ead551b172b73e72afb15955aba6233b076a9772            38999 main/binary-amd64/Packages
- 4d2453e944972bd8908b04857c3aa5a12d9d08f1308f9d9a00a05e2f5c82dfe4            10496 main/binary-amd64/Packages.gz
+ cc3eca44f1aa82b4c8c1329a936dd92104688b26fbe09f59d965145a0876181d            38999 main/binary-amd64/Packages
+ cf20f91d7cddd6f1b284e9155ea1f96701b50d2b412a11014580d7a11e293f2f            10499 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEENrMlBZtZvphxTAUdW5uQjwpm1kcFAms3VZkACgkQW5uQjwpm
-1kcJIg/+PyVJYuTwcKbTuvkRBBIDs4pg+dmLkleYhypHcSnqQJa88q1fRoK9B+TW
-LSwq/r2aLnsAqc8wOXUsu/KywJJjaY/z15dqBQrZW3eCHtRcyR7NB7nx0RO4ITu6
-dFTpcN26r1b65aKoE/yHomUljDx3XuF3vJImjxkr5jJnXEFmoF7IWKp385DPEJvM
-MKNGkkblL/a7A2h8KyUBw71fFXliU9Jrggm1SqVDed0d+vo0/kOkuZ56YbGmyXBb
-b/WDEgeJHP+nTUiMDsWRxiwyj/sMH6RhNSIB87r4wng7wdIkmPadYyqYb60XKWhM
-2MI39yje2HUE3NgY/23lPh0VL7eAwZbry355W/r0+V9JugYWWmfYNylAKM6qlz+P
-cqa/N74EKoGI/QRLuLF7I6jwlnox3UT9pCpneScSMYY6I8OYxZBGV9tM2r3+cFjo
-+xXHhDDOvROlvIvxP8gWQ3lAnWR+5RALkjz8GaD10/2B3HTGbKNI1Bu8Rf761qtO
-2GKbwOKnEa5ygbfPJ9ib7SQUU2WBKp8f4uexbyysB9hO6GamD6IsUo6Yx3Bh6OP3
-u2mdCFx4gISuVCWOgLWn3tUDuglpwkgQXVGI7fLGtwPI2udhlWSqWWbPkxHQJ5UK
-n4TD7CvXPqQYvwB0dq5xboceaaILSAtPpcelfSDtKi09Xbq7410=
-=IOYC
+iQIzBAEBCgAdFiEENrMlBZtZvphxTAUdW5uQjwpm1kcFAms3WFoACgkQW5uQjwpm
+1ke55Q/8CQTOsuczLQT4jWD0dRo2/QdUoxAB7ywUhtiX5GAAmzhQyK5RIYDuXC7A
+kaSPsHhfm4M//5ll+HpHv/dNaOSqSBVc+8m0AnXdh+CxVh3I0BgxJ7b3jZXgicwI
+JXizMvCbQXiFmMPTXwUthH2t7HHuj4EHOFyIQtrHAb/okm2jppmNhjDua1Io/nVp
+Ass+TOb5xg40VaczEQ95llp9I/86zf7WNjQSMmAMH+kQwQZd/e1kgdrgFlffHrB1
+7jzcSDSXVTHrx/9Fl6p94DiC2Y6tI6Sa3M/VvlVVtOmkitpEL+Q3GcMKr8C2M22/
+nfjkGFRMe9pai06ip+pCXkqMW3opG5QlS9t8ziI0+GFSM6cbeRKrGR4457iOILOB
+WyOAAAlL2fjIdCaDhHZvVN72sAmX1ST5qdrSMlGiTnBKtqOW+9LwQ1KJAmXFDkwu
+PukHhR8yCluHnFdNlDQZa/CkNydcI58VsBH9pCPJ73L9kEUWu38gT01VHx8mKd1v
+OE2/d/evNW/HE6ACexVBsr6CHTBbJUlANDnh07lM4yAQfhHpBnJP+7XfkjIi9uEQ
+LkolkWMPBFByf4/nY8v9Su3zHAKS9k4lpbTzOAGvrsG4uJ1wGiQL0Uuyh8OYVorb
+i7xHHXa9uV8am1Iw+WH4rEeenuWGjZYWjiyVqfaVW3rq+pSN6AQ=
+=0Kgm
 -----END PGP SIGNATURE-----
